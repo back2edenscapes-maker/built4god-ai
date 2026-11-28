@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-11-28T07:55:51.660342+00:00
+2026-11-28T20:11:38.240284+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -24,9 +24,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [US voters roundly reject data centers in ballot measures](https://www.semafor.com/article/11/04/2026/us-voters-roundly-reject-data-centers-in-ballot-measures) (Hacker News RSS, 2026-11-04T14:27:02+00:00)
 - [Postman silently auto-installs AI plugins and attempts to share all API data](https://github.com/postmanlabs/postman-app-support/issues/14370) (Hacker News RSS, 2026-11-03T17:22:37+00:00)
 - [Sam Altman says DRAM capacity should go to data centers, not personal computers](https://www.tomshardware.com/tech-industry/data-centers/openai-ceo-says-its-quite-terrible-for-your-pc-to-have-ram-sam-altman-says-data-centers-offer-better-utilization) (Hacker News RSS, 2026-11-01T10:28:22+00:00)
-- [Keplearn: Extract Equations from Data in Seconds](https://github.com/owls-on-wires/keplearn) (Hacker News RSS, 2026-10-29T14:22:53+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Google will soon share Android developers' addresses publicly](https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly) (Hacker News RSS, 2026-11-28T14:23:44+00:00)
 - [Google will show solo Android developers' phone numbers and addresses](https://support.google.com/googleplay/android-developer/answer/17594752?hl=en) (Hacker News RSS, 2026-11-27T03:11:41+00:00)
 - [These are the gifts developers will actually want](https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
 - [Show HN: OpenComputer – an open source alternative to Devin](https://github.com/diggerhq/opencomputer) (Hacker News RSS, 2026-11-20T20:19:56+00:00)
@@ -53,8 +53,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Valve "played capitalism so well they broke it" and now Steam can't be replaced](https://www.gamesradar.com/games/valve-played-capitalism-so-well-they-broke-it-and-now-steam-can-never-be-replaced-former-epic-dev-says-i-dont-think-this-is-fixable) (Hacker News RSS, 2026-11-02T20:42:36+00:00)
 - [Show HN: I've updated my Linux System Call website and API](https://syscall.sh) (Hacker News RSS, 2026-11-02T09:29:16+00:00)
 - [U.S. workers took home their smallest share of capital since at least 1947](https://fortune.com/article/why-did-us-workers-just-take-home-smallest-share-of-capital-since-1947-lowest-ever-recorded) (Hacker News RSS, 2026-11-01T23:20:31+00:00)
-- [The importance of communities around software](https://lumi.codeberg.page/blog/software-community.html) (Hacker News RSS, 2026-10-29T19:27:47+00:00)
-- [Why are good developers so wary of agentic development?](https://martinfowler.com/rachels-ramblings/good-devs-wary.html) (Hacker News RSS, 2026-10-29T13:58:41+00:00)
 
 ## Source errors
 []
