@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:34:43.250112+00:00",
+  "generated_at": "2026-11-29T20:37:09.991628+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,11 +12,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 21,
+      "demand_signal_count": 22,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+          "title": "Nearly 2B credentials exposed in a publicly accessible database",
+          "source": "Hacker News RSS",
+          "published": "2026-11-29T17:26:09+00:00",
+          "seen": "2026-11-29T20:37:08.403178+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
           "title": "Leaked Rosstat data reveals 500k Russian war dead",
@@ -225,7 +233,7 @@
           "title": "These are the gifts developers will actually want",
           "source": "GitHub Blog",
           "published": "2026-11-24T16:00:00+00:00",
-          "seen": "2026-11-29T07:34:42.600981+00:00",
+          "seen": "2026-11-29T20:37:08.403178+00:00",
           "niche": "software"
         },
         {
@@ -257,7 +265,7 @@
           "title": "The best things in open source are built together",
           "source": "GitHub Blog",
           "published": "2026-11-19T16:00:00+00:00",
-          "seen": "2026-11-29T07:34:42.600981+00:00",
+          "seen": "2026-11-29T20:37:08.403178+00:00",
           "niche": "software"
         },
         {
@@ -385,7 +393,7 @@
           "title": "Beyond code generation: A developer\u2019s guide to agentic engineering",
           "source": "GitHub Blog",
           "published": "2026-11-06T22:15:59+00:00",
-          "seen": "2026-11-29T07:34:42.600981+00:00",
+          "seen": "2026-11-29T20:37:08.403178+00:00",
           "niche": "software"
         },
         {
