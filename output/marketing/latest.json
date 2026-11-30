@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:57:04.351193+00:00",
+  "generated_at": "2026-11-30T21:26:53.760074+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -125,11 +125,43 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 10,
+      "demand_signal_count": 14,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
+          "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
+          "source": "Hacker News RSS",
+          "published": "2026-11-30T19:40:15+00:00",
+          "seen": "2026-11-30T21:26:53.760476+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic",
+          "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+          "source": "Hacker News RSS",
+          "published": "2026-11-30T19:15:22+00:00",
+          "seen": "2026-11-30T21:26:53.760476+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "source": "GitHub Blog",
+          "published": "2026-11-30T16:00:00+00:00",
+          "seen": "2026-11-30T21:26:53.760476+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://boristane.com/blog/self-improving-software-is-inevitable",
+          "title": "Self-improving software is inevitable",
+          "source": "Hacker News RSS",
+          "published": "2026-11-30T15:33:41+00:00",
+          "seen": "2026-11-30T21:26:53.760476+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en",
           "title": "Google will show solo Android developers' phone numbers and addresses",
@@ -143,7 +175,7 @@
           "title": "These are the gifts developers will actually want",
           "source": "GitHub Blog",
           "published": "2026-11-24T16:00:00+00:00",
-          "seen": "2026-11-29T16:57:04.351648+00:00",
+          "seen": "2026-11-30T21:26:53.760476+00:00",
           "niche": "software"
         },
         {
@@ -151,7 +183,7 @@
           "title": "The best things in open source are built together",
           "source": "GitHub Blog",
           "published": "2026-11-19T16:00:00+00:00",
-          "seen": "2026-11-29T16:57:04.351648+00:00",
+          "seen": "2026-11-30T21:26:53.760476+00:00",
           "niche": "software"
         },
         {
