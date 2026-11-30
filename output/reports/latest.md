@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-11-29T20:37:09.991628+00:00
+2026-11-30T08:32:25.840381+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -28,6 +28,7 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Sam Altman says DRAM capacity should go to data centers, not personal computers](https://www.tomshardware.com/tech-industry/data-centers/openai-ceo-says-its-quite-terrible-for-your-pc-to-have-ram-sam-altman-says-data-centers-offer-better-utilization) (Hacker News RSS, 2026-11-01T10:28:22+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory) (Hacker News RSS, 2026-11-29T23:36:19+00:00)
 - [Google will soon share Android developers' addresses publicly](https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly) (Hacker News RSS, 2026-11-28T14:23:44+00:00)
 - [Google will show solo Android developers' phone numbers and addresses](https://support.google.com/googleplay/android-developer/answer/17594752?hl=en) (Hacker News RSS, 2026-11-27T03:11:41+00:00)
 - [These are the gifts developers will actually want](https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
