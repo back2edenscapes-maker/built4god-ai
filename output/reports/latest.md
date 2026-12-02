@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-01T02:18:23.983708+00:00
+2026-12-02T02:45:26.264960+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -25,20 +25,22 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [American Voters Overwhelmingly Reject AI Data Centers](https://www.404media.co/american-voters-overwhelmingly-reject-ai-data-centers) (Hacker News RSS, 2026-11-05T00:43:13+00:00)
 - [US voters roundly reject data centers in ballot measures](https://www.semafor.com/article/11/04/2026/us-voters-roundly-reject-data-centers-in-ballot-measures) (Hacker News RSS, 2026-11-04T14:27:02+00:00)
 - [Postman silently auto-installs AI plugins and attempts to share all API data](https://github.com/postmanlabs/postman-app-support/issues/14370) (Hacker News RSS, 2026-11-03T17:22:37+00:00)
-- [Sam Altman says DRAM capacity should go to data centers, not personal computers](https://www.tomshardware.com/tech-industry/data-centers/openai-ceo-says-its-quite-terrible-for-your-pc-to-have-ram-sam-altman-says-data-centers-offer-better-utilization) (Hacker News RSS, 2026-11-01T10:28:22+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal) (Hacker News RSS, 2026-11-30T19:40:15+00:00)
 - [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic) (Hacker News RSS, 2026-11-30T19:15:22+00:00)
 - [Private vulnerability reporting is reshaping open source security on GitHub](https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github) (GitHub Blog, 2026-11-30T16:00:00+00:00)
+- [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github) (GitHub Blog, 2026-11-30T16:00:00+00:00)
 - [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory) (Hacker News RSS, 2026-11-29T23:36:19+00:00)
 - [Google will soon share Android developers' addresses publicly](https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly) (Hacker News RSS, 2026-11-28T14:23:44+00:00)
 - [Google will show solo Android developers' phone numbers and addresses](https://support.google.com/googleplay/android-developer/answer/17594752?hl=en) (Hacker News RSS, 2026-11-27T03:11:41+00:00)
 - [These are the gifts developers will actually want](https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
+- [These are the gifts developers will actually want](https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
 - [Show HN: OpenComputer – an open source alternative to Devin](https://github.com/diggerhq/opencomputer) (Hacker News RSS, 2026-11-20T20:19:56+00:00)
 - [We promoted developers into architects without informing them](https://manidoraisamy.com/developer-to-architect.html) (Hacker News RSS, 2026-11-20T18:17:51+00:00)
 - [Launch HN: Onlook (YC W25) – An open-source developer tool for designers](https://github.com/onlook-dev/onlook) (Hacker News RSS, 2026-11-19T16:34:04+00:00)
 - [The best things in open source are built together](https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together) (GitHub Blog, 2026-11-19T16:00:00+00:00)
+- [The best things in open source are built together](https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together) (GitHub Blog, 2026-11-19T16:00:00+00:00)
 - [Software companies are trying to kill home computing?](https://lateblt.livejournal.com/526188.html) (Hacker News RSS, 2026-11-18T23:49:18+00:00)
 - [When Free Software Isn't Free Enough](https://foss.life/notes/2026/free-software-isnt-free-enough) (Hacker News RSS, 2026-11-18T18:39:28+00:00)
 - [Rust changed me as a developer](https://blog.startifact.com/posts/how-rust-changed-me) (Hacker News RSS, 2026-11-16T20:16:50+00:00)
@@ -58,10 +60,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [A new Go API for JSON](https://go.dev/blog/jsonv2) (Hacker News RSS, 2026-11-04T17:52:11+00:00)
 - [Valve "played capitalism so well they broke it" and now Steam can't be replaced](https://www.gamesradar.com/games/valve-played-capitalism-so-well-they-broke-it-and-now-steam-can-never-be-replaced-former-epic-dev-says-i-dont-think-this-is-fixable) (Hacker News RSS, 2026-11-02T20:42:36+00:00)
 - [Show HN: I've updated my Linux System Call website and API](https://syscall.sh) (Hacker News RSS, 2026-11-02T09:29:16+00:00)
-- [U.S. workers took home their smallest share of capital since at least 1947](https://fortune.com/article/why-did-us-workers-just-take-home-smallest-share-of-capital-since-1947-lowest-ever-recorded) (Hacker News RSS, 2026-11-01T23:20:31+00:00)
 
 ## Source errors
-[]
+[{"source": "Hacker News RSS", "error": "HTTPError: HTTP Error 502: Bad Gateway"}]
 
 ## Recorded revenue
 []
