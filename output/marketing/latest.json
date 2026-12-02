@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:26:53.760074+00:00",
+  "generated_at": "2026-12-02T05:48:19.626183+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -66,11 +66,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 5,
+      "demand_signal_count": 6,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+          "title": "ATProto's private data protocol is now in beta",
+          "source": "Hacker News RSS",
+          "published": "2026-12-01T19:07:37+00:00",
+          "seen": "2026-12-02T05:48:19.626617+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers",
           "title": "Data Processing Incidents on Inference Providers",
@@ -125,7 +133,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 14,
+      "demand_signal_count": 16,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -155,6 +163,14 @@
           "niche": "software"
         },
         {
+          "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "source": "GitHub Blog",
+          "published": "2026-11-30T16:00:00+00:00",
+          "seen": "2026-12-02T05:48:19.626617+00:00",
+          "niche": "software"
+        },
+        {
           "url": "https://boristane.com/blog/self-improving-software-is-inevitable",
           "title": "Self-improving software is inevitable",
           "source": "Hacker News RSS",
@@ -179,11 +195,27 @@
           "niche": "software"
         },
         {
+          "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want",
+          "title": "These are the gifts developers will actually want",
+          "source": "GitHub Blog",
+          "published": "2026-11-24T16:00:00+00:00",
+          "seen": "2026-12-02T05:48:19.626617+00:00",
+          "niche": "software"
+        },
+        {
           "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together",
           "title": "The best things in open source are built together",
           "source": "GitHub Blog",
           "published": "2026-11-19T16:00:00+00:00",
           "seen": "2026-11-30T21:26:53.760476+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together",
+          "title": "The best things in open source are built together",
+          "source": "GitHub Blog",
+          "published": "2026-11-19T16:00:00+00:00",
+          "seen": "2026-12-02T05:48:19.626617+00:00",
           "niche": "software"
         },
         {
@@ -232,14 +264,6 @@
           "source": "Hacker News RSS",
           "published": "2026-11-02T20:42:36+00:00",
           "seen": "2026-11-03T09:02:08.238402+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://fortune.com/article/why-did-us-workers-just-take-home-smallest-share-of-capital-since-1947-lowest-ever-recorded",
-          "title": "U.S. workers took home their smallest share of capital since at least 1947",
-          "source": "Hacker News RSS",
-          "published": "2026-11-01T23:20:31+00:00",
-          "seen": "2026-11-02T09:18:41.576490+00:00",
           "niche": "software"
         }
       ],
