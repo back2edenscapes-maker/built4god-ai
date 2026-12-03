@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-02T02:45:26.264960+00:00
+2026-12-03T07:33:48.156903+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -27,6 +27,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Postman silently auto-installs AI plugins and attempts to share all API data](https://github.com/postmanlabs/postman-app-support/issues/14370) (Hacker News RSS, 2026-11-03T17:22:37+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [The New York Times is shutting down their API](https://news.ycombinator.com/item?id=50736332) (Hacker News RSS, 2026-12-02T21:16:21+00:00)
+- [The Uberization of Software](https://lsrx.net/blog/the-uberization-of-software) (Hacker News RSS, 2026-12-02T20:32:14+00:00)
+- [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss) (Hacker News RSS, 2026-12-02T18:51:35+00:00)
 - [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal) (Hacker News RSS, 2026-11-30T19:40:15+00:00)
 - [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic) (Hacker News RSS, 2026-11-30T19:15:22+00:00)
 - [Private vulnerability reporting is reshaping open source security on GitHub](https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github) (GitHub Blog, 2026-11-30T16:00:00+00:00)
@@ -58,11 +61,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Running a law firm on Free software](https://decoded.legal/blog/2026/11/running-a-law-firm-on-free-software-2026-edition) (Hacker News RSS, 2026-11-07T09:39:06+00:00)
 - [Beyond code generation: A developer’s guide to agentic engineering](https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering) (GitHub Blog, 2026-11-06T22:15:59+00:00)
 - [A new Go API for JSON](https://go.dev/blog/jsonv2) (Hacker News RSS, 2026-11-04T17:52:11+00:00)
-- [Valve "played capitalism so well they broke it" and now Steam can't be replaced](https://www.gamesradar.com/games/valve-played-capitalism-so-well-they-broke-it-and-now-steam-can-never-be-replaced-former-epic-dev-says-i-dont-think-this-is-fixable) (Hacker News RSS, 2026-11-02T20:42:36+00:00)
-- [Show HN: I've updated my Linux System Call website and API](https://syscall.sh) (Hacker News RSS, 2026-11-02T09:29:16+00:00)
 
 ## Source errors
-[{"source": "Hacker News RSS", "error": "HTTPError: HTTP Error 502: Bad Gateway"}]
+[]
 
 ## Recorded revenue
 []
