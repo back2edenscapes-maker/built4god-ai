@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:16:24.787434+00:00",
+  "generated_at": "2026-12-04T17:01:15.514921+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -133,11 +133,35 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 18,
+      "demand_signal_count": 21,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://bexx.io/post/future-of-software-is-open-source",
+          "title": "Future of Software Is Open Source",
+          "source": "Hacker News RSS",
+          "published": "2026-12-04T06:34:56+00:00",
+          "seen": "2026-12-04T17:01:15.515356+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+          "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+          "source": "Hacker News RSS",
+          "published": "2026-12-04T04:14:12+00:00",
+          "seen": "2026-12-04T17:01:15.515356+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+          "title": "Am I a developer or just a good Googler? (2013)",
+          "source": "Hacker News RSS",
+          "published": "2026-12-04T01:49:01+00:00",
+          "seen": "2026-12-04T17:01:15.515356+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://news.ycombinator.com/item?id=50736332",
           "title": "The New York Times is shutting down their API",
@@ -191,7 +215,7 @@
           "title": "Private vulnerability reporting is reshaping open source security on GitHub",
           "source": "GitHub Blog",
           "published": "2026-11-30T16:00:00+00:00",
-          "seen": "2026-12-03T10:16:24.787796+00:00",
+          "seen": "2026-12-04T17:01:15.515356+00:00",
           "niche": "software"
         },
         {
@@ -223,7 +247,7 @@
           "title": "These are the gifts developers will actually want",
           "source": "GitHub Blog",
           "published": "2026-11-24T16:00:00+00:00",
-          "seen": "2026-12-03T10:16:24.787796+00:00",
+          "seen": "2026-12-04T17:01:15.515356+00:00",
           "niche": "software"
         },
         {
@@ -239,7 +263,7 @@
           "title": "The best things in open source are built together",
           "source": "GitHub Blog",
           "published": "2026-11-19T16:00:00+00:00",
-          "seen": "2026-12-03T10:16:24.787796+00:00",
+          "seen": "2026-12-04T17:01:15.515356+00:00",
           "niche": "software"
         },
         {
