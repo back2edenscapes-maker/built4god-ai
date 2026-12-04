@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:33:48.156903+00:00",
+  "generated_at": "2026-12-04T07:58:50.428055+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,7 +12,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 21,
+      "demand_signal_count": 20,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -176,14 +176,6 @@
           "published": "2026-11-04T14:27:02+00:00",
           "seen": "2026-11-04T19:14:31.140808+00:00",
           "niche": "data"
-        },
-        {
-          "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
-          "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
-          "source": "Hacker News RSS",
-          "published": "2026-11-03T17:22:37+00:00",
-          "seen": "2026-11-04T01:23:15.467001+00:00",
-          "niche": "data"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -199,11 +191,27 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 34,
+      "demand_signal_count": 36,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+          "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+          "source": "Hacker News RSS",
+          "published": "2026-12-04T04:14:12+00:00",
+          "seen": "2026-12-04T07:58:50.189838+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+          "title": "Am I a developer or just a good Googler? (2013)",
+          "source": "Hacker News RSS",
+          "published": "2026-12-04T01:49:01+00:00",
+          "seen": "2026-12-04T07:58:50.189838+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://news.ycombinator.com/item?id=50736332",
           "title": "The New York Times is shutting down their API",
@@ -257,7 +265,7 @@
           "title": "Private vulnerability reporting is reshaping open source security on GitHub",
           "source": "GitHub Blog",
           "published": "2026-11-30T16:00:00+00:00",
-          "seen": "2026-12-03T07:33:46.510879+00:00",
+          "seen": "2026-12-04T07:58:50.189838+00:00",
           "niche": "software"
         },
         {
@@ -297,7 +305,7 @@
           "title": "These are the gifts developers will actually want",
           "source": "GitHub Blog",
           "published": "2026-11-24T16:00:00+00:00",
-          "seen": "2026-12-03T07:33:46.510879+00:00",
+          "seen": "2026-12-04T07:58:50.189838+00:00",
           "niche": "software"
         },
         {
@@ -337,7 +345,7 @@
           "title": "The best things in open source are built together",
           "source": "GitHub Blog",
           "published": "2026-11-19T16:00:00+00:00",
-          "seen": "2026-12-03T07:33:46.510879+00:00",
+          "seen": "2026-12-04T07:58:50.189838+00:00",
           "niche": "software"
         },
         {
