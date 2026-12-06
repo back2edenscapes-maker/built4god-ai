@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-06T07:41:04.907350+00:00
+2026-12-06T20:36:36.492891+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -21,9 +21,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Claude Whiteboards, Claude Sheets, and Claude Data](https://claude.com/resources/articles/sheets-whiteboards-data) (Hacker News RSS, 2026-11-10T17:55:07+00:00)
 - [Ultorg: The User Interface for Relational Databases](https://www.ultorg.com) (Hacker News RSS, 2026-11-10T03:59:39+00:00)
 - [ChatGPT silently passes data between connectors and the bounty wants an ID card](https://community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053) (Hacker News RSS, 2026-11-06T22:50:43+00:00)
-- [Google has acquired Crusoe's data center site in southeast Wyoming](https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update) (Hacker News RSS, 2026-11-06T20:09:14+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) (Hacker News RSS, 2026-12-06T17:08:35+00:00)
 - [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble) (Hacker News RSS, 2026-12-04T04:14:12+00:00)
 - [Am I a developer or just a good Googler? (2013)](https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler) (Hacker News RSS, 2026-12-04T01:49:01+00:00)
 - [The New York Times is shutting down their API](https://news.ycombinator.com/item?id=50736332) (Hacker News RSS, 2026-12-02T21:16:21+00:00)
