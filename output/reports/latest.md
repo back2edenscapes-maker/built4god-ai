@@ -1,9 +1,11 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-06T20:36:36.492891+00:00
+2026-12-07T08:22:07.945524+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Data centers in space don't work](https://postquantum.com/quantum-computing/quantum-ai-data-centers-space) (Hacker News RSS, 2026-12-07T00:02:37+00:00)
+- [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks) (Hacker News RSS, 2026-12-06T22:59:51+00:00)
 - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) (Hacker News RSS, 2026-11-29T17:26:09+00:00)
 - [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked) (Hacker News RSS, 2026-11-28T22:36:06+00:00)
 - [Show HN: Fuck_data_brokers.py](https://github.com/gary23w/f-ck_data_brokers) (Hacker News RSS, 2026-11-26T18:37:21+00:00)
@@ -20,9 +22,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [A false smoke alarm almost drowned Jane Street's only NYC datacenter](https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter) (Hacker News RSS, 2026-11-11T16:38:44+00:00)
 - [Claude Whiteboards, Claude Sheets, and Claude Data](https://claude.com/resources/articles/sheets-whiteboards-data) (Hacker News RSS, 2026-11-10T17:55:07+00:00)
 - [Ultorg: The User Interface for Relational Databases](https://www.ultorg.com) (Hacker News RSS, 2026-11-10T03:59:39+00:00)
-- [ChatGPT silently passes data between connectors and the bounty wants an ID card](https://community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053) (Hacker News RSS, 2026-11-06T22:50:43+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw) (Hacker News RSS, 2026-12-06T21:33:36+00:00)
 - [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) (Hacker News RSS, 2026-12-06T17:08:35+00:00)
 - [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble) (Hacker News RSS, 2026-12-04T04:14:12+00:00)
 - [Am I a developer or just a good Googler? (2013)](https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler) (Hacker News RSS, 2026-12-04T01:49:01+00:00)
@@ -58,7 +60,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [AI, activity, and outcomes in software engineering](https://cabird.com/talks/shipping-faster) (Hacker News RSS, 2026-11-11T16:33:28+00:00)
 - [UK House of Lords to propose mandatory CSAM detection software on smartphones](https://observer.co.uk/news/national/article/fight-to-block-child-sexual-abuse-images-unites-peers-and-mps-in-cross-party-campaign) (Hacker News RSS, 2026-11-08T15:57:37+00:00)
 - [Running a law firm on Free software](https://decoded.legal/blog/2026/11/running-a-law-firm-on-free-software-2026-edition) (Hacker News RSS, 2026-11-07T09:39:06+00:00)
-- [Beyond code generation: A developer’s guide to agentic engineering](https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering) (GitHub Blog, 2026-11-06T22:15:59+00:00)
 
 ## Source errors
 []
