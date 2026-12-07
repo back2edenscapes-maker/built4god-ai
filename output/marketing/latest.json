@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:11:09.268178+00:00",
+  "generated_at": "2026-12-07T21:55:02.408586+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -53,12 +53,7 @@
       "published_url": null
     }
   ],
-  "source_errors": [
-    {
-      "source": "Hacker News RSS",
-      "error": "URLError: <urlopen error timed out>"
-    }
-  ],
+  "source_errors": [],
   "research": [
     {
       "id": "data",
@@ -71,11 +66,27 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 6,
+      "demand_signal_count": 8,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms",
+          "title": "Lawmakers Probe Data Security at ID Verification Firms",
+          "source": "Hacker News RSS",
+          "published": "2026-12-07T15:19:41+00:00",
+          "seen": "2026-12-07T21:55:02.409003+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50795410",
+          "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+          "source": "Hacker News RSS",
+          "published": "2026-12-07T14:06:55+00:00",
+          "seen": "2026-12-07T21:55:02.409003+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
           "title": "ATProto's private data protocol is now in beta",
@@ -143,6 +154,14 @@
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://takeitapart.app",
+          "title": "Bento: Take Software Apart",
+          "source": "Hacker News RSS",
+          "published": "2026-12-07T15:30:00+00:00",
+          "seen": "2026-12-07T21:55:02.409003+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://bexx.io/post/future-of-software-is-open-source",
           "title": "Future of Software Is Open Source",
@@ -220,7 +239,7 @@
           "title": "Private vulnerability reporting is reshaping open source security on GitHub",
           "source": "GitHub Blog",
           "published": "2026-11-30T16:00:00+00:00",
-          "seen": "2026-12-06T17:11:09.268631+00:00",
+          "seen": "2026-12-07T21:55:02.409003+00:00",
           "niche": "software"
         },
         {
@@ -252,7 +271,7 @@
           "title": "These are the gifts developers will actually want",
           "source": "GitHub Blog",
           "published": "2026-11-24T16:00:00+00:00",
-          "seen": "2026-12-06T17:11:09.268631+00:00",
+          "seen": "2026-12-07T21:55:02.409003+00:00",
           "niche": "software"
         },
         {
@@ -268,7 +287,7 @@
           "title": "The best things in open source are built together",
           "source": "GitHub Blog",
           "published": "2026-11-19T16:00:00+00:00",
-          "seen": "2026-12-06T17:11:09.268631+00:00",
+          "seen": "2026-12-07T21:55:02.409003+00:00",
           "niche": "software"
         },
         {
@@ -301,14 +320,6 @@
           "source": "Hacker News RSS",
           "published": "2026-11-15T14:46:58+00:00",
           "seen": "2026-11-15T15:40:08.865240+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering",
-          "title": "Beyond code generation: A developer\u2019s guide to agentic engineering",
-          "source": "GitHub Blog",
-          "published": "2026-11-06T22:15:59+00:00",
-          "seen": "2026-11-29T16:57:04.351648+00:00",
           "niche": "software"
         }
       ],
