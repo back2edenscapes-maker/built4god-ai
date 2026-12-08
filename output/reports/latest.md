@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-07T08:22:07.945524+00:00
+2026-12-08T02:08:35.020088+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -24,6 +24,7 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Ultorg: The User Interface for Relational Databases](https://www.ultorg.com) (Hacker News RSS, 2026-11-10T03:59:39+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Bento: Take Software Apart](https://takeitapart.app) (Hacker News RSS, 2026-12-07T15:30:00+00:00)
 - [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw) (Hacker News RSS, 2026-12-06T21:33:36+00:00)
 - [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) (Hacker News RSS, 2026-12-06T17:08:35+00:00)
 - [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble) (Hacker News RSS, 2026-12-04T04:14:12+00:00)
@@ -59,7 +60,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Our software engineering interviews are changing a little](https://blog.janestreet.com/software-engineering-interviews-are-changing-a-little) (Hacker News RSS, 2026-11-12T14:05:28+00:00)
 - [AI, activity, and outcomes in software engineering](https://cabird.com/talks/shipping-faster) (Hacker News RSS, 2026-11-11T16:33:28+00:00)
 - [UK House of Lords to propose mandatory CSAM detection software on smartphones](https://observer.co.uk/news/national/article/fight-to-block-child-sexual-abuse-images-unites-peers-and-mps-in-cross-party-campaign) (Hacker News RSS, 2026-11-08T15:57:37+00:00)
-- [Running a law firm on Free software](https://decoded.legal/blog/2026/11/running-a-law-firm-on-free-software-2026-edition) (Hacker News RSS, 2026-11-07T09:39:06+00:00)
 
 ## Source errors
 []
