@@ -1,9 +1,10 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-08T02:08:35.020088+00:00
+2026-12-08T18:37:04.136137+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Australia Post hacked, data of 5M customers accessed](https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html) (Hacker News RSS, 2026-12-08T15:15:31+00:00)
 - [Data centers in space don't work](https://postquantum.com/quantum-computing/quantum-ai-data-centers-space) (Hacker News RSS, 2026-12-07T00:02:37+00:00)
 - [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks) (Hacker News RSS, 2026-12-06T22:59:51+00:00)
 - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) (Hacker News RSS, 2026-11-29T17:26:09+00:00)
@@ -59,7 +60,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [AI is turning Apple's app review process into a nightmare for synth developers](https://synthanatomy.com/2026/11/ai-is-turning-apples-app-review-process-into-a-nightmare-for-developers.html) (Hacker News RSS, 2026-11-12T21:09:49+00:00)
 - [Our software engineering interviews are changing a little](https://blog.janestreet.com/software-engineering-interviews-are-changing-a-little) (Hacker News RSS, 2026-11-12T14:05:28+00:00)
 - [AI, activity, and outcomes in software engineering](https://cabird.com/talks/shipping-faster) (Hacker News RSS, 2026-11-11T16:33:28+00:00)
-- [UK House of Lords to propose mandatory CSAM detection software on smartphones](https://observer.co.uk/news/national/article/fight-to-block-child-sexual-abuse-images-unites-peers-and-mps-in-cross-party-campaign) (Hacker News RSS, 2026-11-08T15:57:37+00:00)
 
 ## Source errors
 []
