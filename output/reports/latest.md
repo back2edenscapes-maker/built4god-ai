@@ -1,9 +1,11 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-10T22:54:07.620586+00:00
+2026-12-11T15:14:33.403591+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment) (Hacker News RSS, 2026-12-11T01:42:06+00:00)
+- [500 papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data) (Hacker News RSS, 2026-12-10T23:54:58+00:00)
 - [Australia Post hacked, data of 5M customers accessed](https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html) (Hacker News RSS, 2026-12-08T15:15:31+00:00)
 - [Data centers in space don't work](https://postquantum.com/quantum-computing/quantum-ai-data-centers-space) (Hacker News RSS, 2026-12-07T00:02:37+00:00)
 - [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks) (Hacker News RSS, 2026-12-06T22:59:51+00:00)
@@ -23,6 +25,7 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [A false smoke alarm almost drowned Jane Street's only NYC datacenter](https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter) (Hacker News RSS, 2026-11-11T16:38:44+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) (Hacker News RSS, 2026-12-11T05:00:21+00:00)
 - [AI made me quit my developer career](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career) (Hacker News RSS, 2026-12-09T00:33:18+00:00)
 - [Bento: Take Software Apart](https://takeitapart.app) (Hacker News RSS, 2026-12-07T15:30:00+00:00)
 - [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw) (Hacker News RSS, 2026-12-06T21:33:36+00:00)
