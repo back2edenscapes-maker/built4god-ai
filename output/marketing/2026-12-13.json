@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:09:23.408895+00:00",
+  "generated_at": "2026-12-13T23:49:19.928709+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -66,7 +66,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 7,
+      "demand_signal_count": 6,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -117,14 +117,6 @@
           "source": "Hacker News RSS",
           "published": "2026-11-21T10:33:57+00:00",
           "seen": "2026-11-21T16:10:17.902437+00:00",
-          "niche": "data"
-        },
-        {
-          "url": "https://motherduck.com/blog/the-data-intelligence-engineer",
-          "title": "The Dawn of the Data Intelligence Engineer",
-          "source": "Hacker News RSS",
-          "published": "2026-11-13T09:08:18+00:00",
-          "seen": "2026-11-13T16:26:31.508108+00:00",
           "niche": "data"
         }
       ],
@@ -231,7 +223,7 @@
           "title": "Private vulnerability reporting is reshaping open source security on GitHub",
           "source": "GitHub Blog",
           "published": "2026-11-30T16:00:00+00:00",
-          "seen": "2026-12-13T00:09:23.409295+00:00",
+          "seen": "2026-12-13T23:49:19.929111+00:00",
           "niche": "software"
         },
         {
