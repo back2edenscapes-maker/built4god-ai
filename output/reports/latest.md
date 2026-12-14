@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-13T21:45:38.279170+00:00
+2026-12-14T14:17:14.891257+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -20,9 +20,10 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use](https://xusheng.dev/posts/windows-coding-agent-telemetry) (Hacker News RSS, 2026-11-16T22:58:20+00:00)
 - [Just 400 US Data Centers Use More Electricity Than Michigan](https://www.wired.com/story/data-centers-use-more-electricity-than-michigan) (Hacker News RSS, 2026-11-16T18:04:55+00:00)
 - [Will we put data centers in space?](https://www.forethought.org/research/will-we-really-put-data-centers-in-space) (Hacker News RSS, 2026-11-14T17:35:33+00:00)
-- [Italy fines Meta $887M over Android users' data access](https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14) (Hacker News RSS, 2026-11-14T13:48:06+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid) (Hacker News RSS, 2026-12-14T11:52:31+00:00)
+- [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical) (Hacker News RSS, 2026-12-13T23:31:19+00:00)
 - [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) (Hacker News RSS, 2026-12-11T05:00:21+00:00)
 - [AI made me quit my developer career](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career) (Hacker News RSS, 2026-12-09T00:33:18+00:00)
 - [Bento: Take Software Apart](https://takeitapart.app) (Hacker News RSS, 2026-12-07T15:30:00+00:00)
