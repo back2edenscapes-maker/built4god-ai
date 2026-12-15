@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-14T14:17:14.891257+00:00
+2026-12-15T13:59:58.427776+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -19,7 +19,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Visa, Mastercard and JPMorgan Customer Data Leaked by Hackers](https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87) (Hacker News RSS, 2026-11-19T23:32:11+00:00)
 - [Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use](https://xusheng.dev/posts/windows-coding-agent-telemetry) (Hacker News RSS, 2026-11-16T22:58:20+00:00)
 - [Just 400 US Data Centers Use More Electricity Than Michigan](https://www.wired.com/story/data-centers-use-more-electricity-than-michigan) (Hacker News RSS, 2026-11-16T18:04:55+00:00)
-- [Will we put data centers in space?](https://www.forethought.org/research/will-we-really-put-data-centers-in-space) (Hacker News RSS, 2026-11-14T17:35:33+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid) (Hacker News RSS, 2026-12-14T11:52:31+00:00)
@@ -54,8 +53,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Software is breaking down at a systemic level](https://www.breck-mckye.com/blog/2026/11/software-is-breaking-down-at-a-systemic-level) (Hacker News RSS, 2026-11-16T18:17:17+00:00)
 - [Tor Project Issues Rapid-Response DoS-Defense Fix Amid Sustained DDoS Attack](https://forum.torproject.org/t/security-release-0-4-9-17/22454) (Hacker News RSS, 2026-11-16T00:21:54+00:00)
 - [All AI-generated code should be Open Source](https://jakub.jankiewicz.org/blog/ai-code-open-source) (Hacker News RSS, 2026-11-15T14:46:58+00:00)
-- [US IRS free online tax filing open source repo (2025)](https://github.com/IRS-Public/direct-file) (Hacker News RSS, 2026-11-14T17:48:20+00:00)
-- [A Family Tree of Software Job Titles](https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles) (Hacker News RSS, 2026-11-14T17:45:19+00:00)
 
 ## Source errors
 []

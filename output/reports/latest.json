@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:17:14.891257+00:00",
+  "generated_at": "2026-12-15T13:59:58.427776+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,7 +12,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 16,
+      "demand_signal_count": 15,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -136,14 +136,6 @@
           "published": "2026-11-16T18:04:55+00:00",
           "seen": "2026-11-16T22:10:30.202568+00:00",
           "niche": "data"
-        },
-        {
-          "url": "https://www.forethought.org/research/will-we-really-put-data-centers-in-space",
-          "title": "Will we put data centers in space?",
-          "source": "Hacker News RSS",
-          "published": "2026-11-14T17:35:33+00:00",
-          "seen": "2026-11-15T06:40:25.015938+00:00",
-          "niche": "data"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -159,7 +151,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 34,
+      "demand_signal_count": 32,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -289,7 +281,7 @@
           "title": "Private vulnerability reporting is reshaping open source security on GitHub",
           "source": "GitHub Blog",
           "published": "2026-11-30T16:00:00+00:00",
-          "seen": "2026-12-14T14:17:11.709743+00:00",
+          "seen": "2026-12-15T13:59:55.834094+00:00",
           "niche": "software"
         },
         {
@@ -418,22 +410,6 @@
           "source": "Hacker News RSS",
           "published": "2026-11-15T14:46:58+00:00",
           "seen": "2026-11-15T18:54:31.121510+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://github.com/IRS-Public/direct-file",
-          "title": "US IRS free online tax filing open source repo (2025)",
-          "source": "Hacker News RSS",
-          "published": "2026-11-14T17:48:20+00:00",
-          "seen": "2026-11-15T06:40:25.015938+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles",
-          "title": "A Family Tree of Software Job Titles",
-          "source": "Hacker News RSS",
-          "published": "2026-11-14T17:45:19+00:00",
-          "seen": "2026-11-15T06:40:25.015938+00:00",
           "niche": "software"
         }
       ],
