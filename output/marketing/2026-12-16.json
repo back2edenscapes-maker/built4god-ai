@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:44:40.305124+00:00",
+  "generated_at": "2026-12-16T18:57:01.683364+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -66,11 +66,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 6,
+      "demand_signal_count": 7,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review",
+          "title": "Pwned Rewind: Your Data Breach History in Review",
+          "source": "Hacker News RSS",
+          "published": "2026-12-16T10:19:51+00:00",
+          "seen": "2026-12-16T18:57:01.683756+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
           "title": "Australia Post hacked, data of 5M customers accessed",
@@ -133,7 +141,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 22,
+      "demand_signal_count": 21,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -304,14 +312,6 @@
           "source": "Hacker News RSS",
           "published": "2026-11-17T01:35:16+00:00",
           "seen": "2026-11-17T17:38:23.174459+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026",
-          "title": "Microsoft blames monster email outage on software defect introduced in July fix",
-          "source": "Hacker News RSS",
-          "published": "2026-11-16T13:18:22+00:00",
-          "seen": "2026-11-16T18:35:05.328776+00:00",
           "niche": "software"
         }
       ],
