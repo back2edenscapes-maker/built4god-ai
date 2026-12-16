@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:38:35.534953+00:00",
+  "generated_at": "2026-12-16T21:07:59.492546+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,11 +12,27 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 15,
+      "demand_signal_count": 16,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026",
+          "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+          "source": "Hacker News RSS",
+          "published": "2026-12-16T18:45:47+00:00",
+          "seen": "2026-12-16T21:07:58.946772+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium",
+          "title": "Toronto approves one-year data centre moratorium",
+          "source": "Hacker News RSS",
+          "published": "2026-12-16T17:53:23+00:00",
+          "seen": "2026-12-16T21:07:58.946772+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
           "title": "Pretraining data can play a large role in misalignment",
@@ -128,14 +144,6 @@
           "published": "2026-11-16T22:58:20+00:00",
           "seen": "2026-11-17T07:59:12.746224+00:00",
           "niche": "data"
-        },
-        {
-          "url": "https://www.wired.com/story/data-centers-use-more-electricity-than-michigan",
-          "title": "Just 400 US Data Centers Use More Electricity Than Michigan",
-          "source": "Hacker News RSS",
-          "published": "2026-11-16T18:04:55+00:00",
-          "seen": "2026-11-16T22:10:30.202568+00:00",
-          "niche": "data"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -151,7 +159,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 31,
+      "demand_signal_count": 29,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -386,22 +394,6 @@
           "source": "Hacker News RSS",
           "published": "2026-11-18T18:39:28+00:00",
           "seen": "2026-11-19T07:31:35.299667+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://blog.startifact.com/posts/how-rust-changed-me",
-          "title": "Rust changed me as a developer",
-          "source": "Hacker News RSS",
-          "published": "2026-11-16T20:16:50+00:00",
-          "seen": "2026-11-17T07:59:12.746224+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://www.breck-mckye.com/blog/2026/11/software-is-breaking-down-at-a-systemic-level",
-          "title": "Software is breaking down at a systemic level",
-          "source": "Hacker News RSS",
-          "published": "2026-11-16T18:17:17+00:00",
-          "seen": "2026-11-16T22:10:30.202568+00:00",
           "niche": "software"
         }
       ],

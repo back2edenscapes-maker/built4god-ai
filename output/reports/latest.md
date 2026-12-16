@@ -1,9 +1,11 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-16T08:38:35.534953+00:00
+2026-12-16T21:07:59.492546+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026) (Hacker News RSS, 2026-12-16T18:45:47+00:00)
+- [Toronto approves one-year data centre moratorium](https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium) (Hacker News RSS, 2026-12-16T17:53:23+00:00)
 - [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment) (Hacker News RSS, 2026-12-11T01:42:06+00:00)
 - [500 papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data) (Hacker News RSS, 2026-12-10T23:54:58+00:00)
 - [Australia Post hacked, data of 5M customers accessed](https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html) (Hacker News RSS, 2026-12-08T15:15:31+00:00)
@@ -18,7 +20,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [FBI reportedly investigating apparent hack of its criminal database](https://www.bbc.com/news/articles/cvze7de86pk3o) (Hacker News RSS, 2026-11-21T10:33:57+00:00)
 - [Visa, Mastercard and JPMorgan Customer Data Leaked by Hackers](https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87) (Hacker News RSS, 2026-11-19T23:32:11+00:00)
 - [Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use](https://xusheng.dev/posts/windows-coding-agent-telemetry) (Hacker News RSS, 2026-11-16T22:58:20+00:00)
-- [Just 400 US Data Centers Use More Electricity Than Michigan](https://www.wired.com/story/data-centers-use-more-electricity-than-michigan) (Hacker News RSS, 2026-11-16T18:04:55+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models) (Hacker News RSS, 2026-12-16T00:36:57+00:00)
@@ -50,8 +51,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [The best things in open source are built together](https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together) (GitHub Blog, 2026-11-19T16:00:00+00:00)
 - [Software companies are trying to kill home computing?](https://lateblt.livejournal.com/526188.html) (Hacker News RSS, 2026-11-18T23:49:18+00:00)
 - [When Free Software Isn't Free Enough](https://foss.life/notes/2026/free-software-isnt-free-enough) (Hacker News RSS, 2026-11-18T18:39:28+00:00)
-- [Rust changed me as a developer](https://blog.startifact.com/posts/how-rust-changed-me) (Hacker News RSS, 2026-11-16T20:16:50+00:00)
-- [Software is breaking down at a systemic level](https://www.breck-mckye.com/blog/2026/11/software-is-breaking-down-at-a-systemic-level) (Hacker News RSS, 2026-11-16T18:17:17+00:00)
 
 ## Source errors
 []
