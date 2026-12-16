@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-15T13:59:58.427776+00:00
+2026-12-16T08:38:35.534953+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -21,6 +21,7 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Just 400 US Data Centers Use More Electricity Than Michigan](https://www.wired.com/story/data-centers-use-more-electricity-than-michigan) (Hacker News RSS, 2026-11-16T18:04:55+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models) (Hacker News RSS, 2026-12-16T00:36:57+00:00)
 - [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid) (Hacker News RSS, 2026-12-14T11:52:31+00:00)
 - [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical) (Hacker News RSS, 2026-12-13T23:31:19+00:00)
 - [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) (Hacker News RSS, 2026-12-11T05:00:21+00:00)
@@ -51,8 +52,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [When Free Software Isn't Free Enough](https://foss.life/notes/2026/free-software-isnt-free-enough) (Hacker News RSS, 2026-11-18T18:39:28+00:00)
 - [Rust changed me as a developer](https://blog.startifact.com/posts/how-rust-changed-me) (Hacker News RSS, 2026-11-16T20:16:50+00:00)
 - [Software is breaking down at a systemic level](https://www.breck-mckye.com/blog/2026/11/software-is-breaking-down-at-a-systemic-level) (Hacker News RSS, 2026-11-16T18:17:17+00:00)
-- [Tor Project Issues Rapid-Response DoS-Defense Fix Amid Sustained DDoS Attack](https://forum.torproject.org/t/security-release-0-4-9-17/22454) (Hacker News RSS, 2026-11-16T00:21:54+00:00)
-- [All AI-generated code should be Open Source](https://jakub.jankiewicz.org/blog/ai-code-open-source) (Hacker News RSS, 2026-11-15T14:46:58+00:00)
 
 ## Source errors
 []
