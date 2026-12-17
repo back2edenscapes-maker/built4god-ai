@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:14:47.046885+00:00",
+  "generated_at": "2026-12-17T22:09:27.065337+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -392,7 +392,12 @@
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
     }
   ],
-  "source_errors": [],
+  "source_errors": [
+    {
+      "source": "Hacker News RSS",
+      "error": "HTTPError: HTTP Error 502: Bad Gateway"
+    }
+  ],
   "verified_manual_revenue": [],
   "note": "Heuristic leads, not validated businesses or earnings forecasts."
 }

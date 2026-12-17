@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-17T13:14:47.046885+00:00
+2026-12-17T22:09:27.065337+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -52,7 +52,7 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [When Free Software Isn't Free Enough](https://foss.life/notes/2026/free-software-isnt-free-enough) (Hacker News RSS, 2026-11-18T18:39:28+00:00)
 
 ## Source errors
-[]
+[{"source": "Hacker News RSS", "error": "HTTPError: HTTP Error 502: Bad Gateway"}]
 
 ## Recorded revenue
 []
