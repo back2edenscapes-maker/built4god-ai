@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-16T21:07:59.492546+00:00
+2026-12-17T05:58:24.284452+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -19,7 +19,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Data Processing Incidents on Inference Providers](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers) (Hacker News RSS, 2026-11-22T02:14:14+00:00)
 - [FBI reportedly investigating apparent hack of its criminal database](https://www.bbc.com/news/articles/cvze7de86pk3o) (Hacker News RSS, 2026-11-21T10:33:57+00:00)
 - [Visa, Mastercard and JPMorgan Customer Data Leaked by Hackers](https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87) (Hacker News RSS, 2026-11-19T23:32:11+00:00)
-- [Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use](https://xusheng.dev/posts/windows-coding-agent-telemetry) (Hacker News RSS, 2026-11-16T22:58:20+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models) (Hacker News RSS, 2026-12-16T00:36:57+00:00)
