@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:57:01.683364+00:00",
+  "generated_at": "2026-12-17T15:05:57.640567+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -141,7 +141,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 21,
+      "demand_signal_count": 19,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -296,22 +296,6 @@
           "source": "GitHub Blog",
           "published": "2026-11-19T16:00:00+00:00",
           "seen": "2026-12-08T20:28:56.159186+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://jordankrueger.com/blog/better-open-source-not-more-apps",
-          "title": "We don't need more apps. We need better open source",
-          "source": "Hacker News RSS",
-          "published": "2026-11-17T14:45:36+00:00",
-          "seen": "2026-11-17T17:38:23.174459+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
-          "title": "Claude Mythos slashed software work to onboard AMD GPUs to around three days",
-          "source": "Hacker News RSS",
-          "published": "2026-11-17T01:35:16+00:00",
-          "seen": "2026-11-17T17:38:23.174459+00:00",
           "niche": "software"
         }
       ],
