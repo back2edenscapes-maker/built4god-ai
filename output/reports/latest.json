@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:53:25.337011+00:00",
+  "generated_at": "2026-12-18T22:04:23.825896+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -151,7 +151,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 29,
+      "demand_signal_count": 28,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -379,14 +379,6 @@
           "published": "2026-11-18T23:49:18+00:00",
           "seen": "2026-11-19T07:31:35.299667+00:00",
           "niche": "software"
-        },
-        {
-          "url": "https://foss.life/notes/2026/free-software-isnt-free-enough",
-          "title": "When Free Software Isn't Free Enough",
-          "source": "Hacker News RSS",
-          "published": "2026-11-18T18:39:28+00:00",
-          "seen": "2026-11-19T07:31:35.299667+00:00",
-          "niche": "software"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -419,7 +411,12 @@
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
     }
   ],
-  "source_errors": [],
+  "source_errors": [
+    {
+      "source": "Hacker News RSS",
+      "error": "HTTPError: HTTP Error 502: Bad Gateway"
+    }
+  ],
   "verified_manual_revenue": [],
   "note": "Heuristic leads, not validated businesses or earnings forecasts."
 }
