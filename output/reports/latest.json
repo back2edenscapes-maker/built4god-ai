@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:09:27.065337+00:00",
+  "generated_at": "2026-12-18T05:29:28.381279+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -390,14 +390,36 @@
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
-    }
-  ],
-  "source_errors": [
+    },
     {
-      "source": "Hacker News RSS",
-      "error": "HTTPError: HTTP Error 502: Bad Gateway"
+      "id": "workflow",
+      "title": "Workflow planning toolkit",
+      "score": 17,
+      "dimensions_1_to_5": {
+        "startup_cost": 5,
+        "competition": 1,
+        "automation_feasibility": 4,
+        "potential_revenue": 1,
+        "speed_to_launch": 5
+      },
+      "demand_signal_count": 1,
+      "competition_status": "unverified",
+      "revenue_status": "unverified",
+      "startup_cost_usd": 0,
+      "evidence": [
+        {
+          "url": "https://lukstei.com/dsh-plugins",
+          "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+          "source": "Hacker News RSS",
+          "published": "2026-12-17T22:30:17+00:00",
+          "seen": "2026-12-18T05:29:27.942967+00:00",
+          "niche": "workflow"
+        }
+      ],
+      "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
     }
   ],
+  "source_errors": [],
   "verified_manual_revenue": [],
   "note": "Heuristic leads, not validated businesses or earnings forecasts."
 }

@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-17T22:09:27.065337+00:00
+2026-12-18T05:29:28.381279+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -50,9 +50,12 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [The best things in open source are built together](https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together) (GitHub Blog, 2026-11-19T16:00:00+00:00)
 - [Software companies are trying to kill home computing?](https://lateblt.livejournal.com/526188.html) (Hacker News RSS, 2026-11-18T23:49:18+00:00)
 - [When Free Software Isn't Free Enough](https://foss.life/notes/2026/free-software-isnt-free-enough) (Hacker News RSS, 2026-11-18T18:39:28+00:00)
+## Workflow planning toolkit — priority 17/30
+News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins) (Hacker News RSS, 2026-12-17T22:30:17+00:00)
 
 ## Source errors
-[{"source": "Hacker News RSS", "error": "HTTPError: HTTP Error 502: Bad Gateway"}]
+[]
 
 ## Recorded revenue
 []
