@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-19T12:19:35.018262+00:00
+2026-12-19T21:24:26.448655+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -23,6 +23,7 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Visa, Mastercard and JPMorgan Customer Data Leaked by Hackers](https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87) (Hacker News RSS, 2026-11-19T23:32:11+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Capitalism and Inefficient Consumption](https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html) (Hacker News RSS, 2026-12-19T18:19:24+00:00)
 - [DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate](https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate) (Hacker News RSS, 2026-12-18T18:23:29+00:00)
 - [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models) (Hacker News RSS, 2026-12-16T00:36:57+00:00)
 - [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid) (Hacker News RSS, 2026-12-14T11:52:31+00:00)
@@ -48,9 +49,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [These are the gifts developers will actually want](https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
 - [Show HN: OpenComputer – an open source alternative to Devin](https://github.com/diggerhq/opencomputer) (Hacker News RSS, 2026-11-20T20:19:56+00:00)
 - [We promoted developers into architects without informing them](https://manidoraisamy.com/developer-to-architect.html) (Hacker News RSS, 2026-11-20T18:17:51+00:00)
-- [Launch HN: Onlook (YC W25) – An open-source developer tool for designers](https://github.com/onlook-dev/onlook) (Hacker News RSS, 2026-11-19T16:34:04+00:00)
-- [The best things in open source are built together](https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together) (GitHub Blog, 2026-11-19T16:00:00+00:00)
-- [The best things in open source are built together](https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together) (GitHub Blog, 2026-11-19T16:00:00+00:00)
 ## Workflow planning toolkit — priority 17/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins) (Hacker News RSS, 2026-12-17T22:30:17+00:00)

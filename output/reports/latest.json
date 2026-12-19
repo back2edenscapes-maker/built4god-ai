@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:19:35.018262+00:00",
+  "generated_at": "2026-12-19T21:24:26.448655+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -167,11 +167,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 28,
+      "demand_signal_count": 26,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
+          "title": "Capitalism and Inefficient Consumption",
+          "source": "Hacker News RSS",
+          "published": "2026-12-19T18:19:24+00:00",
+          "seen": "2026-12-19T21:24:26.271988+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate",
           "title": "DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate",
@@ -370,30 +378,6 @@
           "source": "Hacker News RSS",
           "published": "2026-11-20T18:17:51+00:00",
           "seen": "2026-11-21T07:15:56.194491+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://github.com/onlook-dev/onlook",
-          "title": "Launch HN: Onlook (YC W25) \u2013 An open-source developer tool for designers",
-          "source": "Hacker News RSS",
-          "published": "2026-11-19T16:34:04+00:00",
-          "seen": "2026-11-19T20:42:09.736343+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together",
-          "title": "The best things in open source are built together",
-          "source": "GitHub Blog",
-          "published": "2026-11-19T16:00:00+00:00",
-          "seen": "2026-12-01T02:18:22.410671+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together",
-          "title": "The best things in open source are built together",
-          "source": "GitHub Blog",
-          "published": "2026-11-19T16:00:00+00:00",
-          "seen": "2026-12-09T11:32:26.600380+00:00",
           "niche": "software"
         }
       ],
