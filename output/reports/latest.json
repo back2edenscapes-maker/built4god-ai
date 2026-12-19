@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:04:23.825896+00:00",
+  "generated_at": "2026-12-19T05:19:55.588139+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,11 +12,27 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 15,
+      "demand_signal_count": 17,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien",
+          "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+          "source": "Hacker News RSS",
+          "published": "2026-12-18T19:22:34+00:00",
+          "seen": "2026-12-19T05:19:54.101588+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+          "source": "Hacker News RSS",
+          "published": "2026-12-18T18:20:59+00:00",
+          "seen": "2026-12-19T05:19:54.101588+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://redis.io/blog/security-incident-redis-development-systems-122026",
           "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
@@ -156,6 +172,14 @@
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate",
+          "title": "DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate",
+          "source": "Hacker News RSS",
+          "published": "2026-12-18T18:23:29+00:00",
+          "seen": "2026-12-19T05:19:54.101588+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://openintelligence.foundation/protect-open-models",
           "title": "We call upon Congress to protect open source and open-weight A.I.",
@@ -371,14 +395,6 @@
           "published": "2026-11-19T16:00:00+00:00",
           "seen": "2026-12-09T11:32:26.600380+00:00",
           "niche": "software"
-        },
-        {
-          "url": "https://lateblt.livejournal.com/526188.html",
-          "title": "Software companies are trying to kill home computing?",
-          "source": "Hacker News RSS",
-          "published": "2026-11-18T23:49:18+00:00",
-          "seen": "2026-11-19T07:31:35.299667+00:00",
-          "niche": "software"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -411,12 +427,7 @@
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
     }
   ],
-  "source_errors": [
-    {
-      "source": "Hacker News RSS",
-      "error": "HTTPError: HTTP Error 502: Bad Gateway"
-    }
-  ],
+  "source_errors": [],
   "verified_manual_revenue": [],
   "note": "Heuristic leads, not validated businesses or earnings forecasts."
 }

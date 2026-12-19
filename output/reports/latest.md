@@ -1,9 +1,11 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-18T22:04:23.825896+00:00
+2026-12-19T05:19:55.588139+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Personal data of 600k Belgians stolen in cyberattack on tax authority](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien) (Hacker News RSS, 2026-12-18T19:22:34+00:00)
+- [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) (Hacker News RSS, 2026-12-18T18:20:59+00:00)
 - [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026) (Hacker News RSS, 2026-12-16T18:45:47+00:00)
 - [Toronto approves one-year data centre moratorium](https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium) (Hacker News RSS, 2026-12-16T17:53:23+00:00)
 - [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment) (Hacker News RSS, 2026-12-11T01:42:06+00:00)
@@ -21,6 +23,7 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Visa, Mastercard and JPMorgan Customer Data Leaked by Hackers](https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87) (Hacker News RSS, 2026-11-19T23:32:11+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate](https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate) (Hacker News RSS, 2026-12-18T18:23:29+00:00)
 - [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models) (Hacker News RSS, 2026-12-16T00:36:57+00:00)
 - [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid) (Hacker News RSS, 2026-12-14T11:52:31+00:00)
 - [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical) (Hacker News RSS, 2026-12-13T23:31:19+00:00)
@@ -48,13 +51,12 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Launch HN: Onlook (YC W25) – An open-source developer tool for designers](https://github.com/onlook-dev/onlook) (Hacker News RSS, 2026-11-19T16:34:04+00:00)
 - [The best things in open source are built together](https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together) (GitHub Blog, 2026-11-19T16:00:00+00:00)
 - [The best things in open source are built together](https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together) (GitHub Blog, 2026-11-19T16:00:00+00:00)
-- [Software companies are trying to kill home computing?](https://lateblt.livejournal.com/526188.html) (Hacker News RSS, 2026-11-18T23:49:18+00:00)
 ## Workflow planning toolkit — priority 17/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins) (Hacker News RSS, 2026-12-17T22:30:17+00:00)
 
 ## Source errors
-[{"source": "Hacker News RSS", "error": "HTTPError: HTTP Error 502: Bad Gateway"}]
+[]
 
 ## Recorded revenue
 []
