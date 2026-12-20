@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:09:48.592095+00:00",
+  "generated_at": "2026-12-20T12:26:42.667918+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,11 +12,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 16,
+      "demand_signal_count": 17,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+          "title": "AMD's Venice SoC: Navigating the Data Canals",
+          "source": "Hacker News RSS",
+          "published": "2026-12-20T03:36:13+00:00",
+          "seen": "2026-12-20T12:26:38.327475+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien",
           "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
@@ -159,17 +167,25 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 27,
+      "demand_signal_count": 28,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
         {
+          "url": "https://colinhacks.com/essays/typescript-content-mappers",
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "source": "Hacker News RSS",
+          "published": "2026-12-20T07:48:49+00:00",
+          "seen": "2026-12-20T12:26:38.327475+00:00",
+          "niche": "software"
+        },
+        {
           "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
           "title": "Don't pay Claude API rates",
           "source": "Hacker News RSS",
           "published": "2026-12-19T22:47:07+00:00",
-          "seen": "2026-12-20T05:09:43.200327+00:00",
+          "seen": "2026-12-20T12:26:38.327475+00:00",
           "niche": "software"
         },
         {
