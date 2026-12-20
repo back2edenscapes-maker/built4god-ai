@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:26:42.667918+00:00",
+  "generated_at": "2026-12-20T21:40:08.782704+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,17 +12,25 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 17,
+      "demand_signal_count": 18,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
         {
+          "url": "https://luxir.org",
+          "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+          "source": "Hacker News RSS",
+          "published": "2026-12-20T17:54:24+00:00",
+          "seen": "2026-12-20T21:40:03.116285+00:00",
+          "niche": "data"
+        },
+        {
           "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
           "title": "AMD's Venice SoC: Navigating the Data Canals",
           "source": "Hacker News RSS",
           "published": "2026-12-20T03:36:13+00:00",
-          "seen": "2026-12-20T12:26:38.327475+00:00",
+          "seen": "2026-12-20T21:40:03.116285+00:00",
           "niche": "data"
         },
         {
@@ -167,7 +175,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 28,
+      "demand_signal_count": 26,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -177,7 +185,7 @@
           "title": "TypeScript's new Content Mapper API is a big deal",
           "source": "Hacker News RSS",
           "published": "2026-12-20T07:48:49+00:00",
-          "seen": "2026-12-20T12:26:38.327475+00:00",
+          "seen": "2026-12-20T21:40:03.116285+00:00",
           "niche": "software"
         },
         {
@@ -378,22 +386,6 @@
           "source": "GitHub Blog",
           "published": "2026-11-24T16:00:00+00:00",
           "seen": "2026-12-09T11:32:26.600380+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://github.com/diggerhq/opencomputer",
-          "title": "Show HN: OpenComputer \u2013 an open source alternative to Devin",
-          "source": "Hacker News RSS",
-          "published": "2026-11-20T20:19:56+00:00",
-          "seen": "2026-11-21T07:15:56.194491+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://manidoraisamy.com/developer-to-architect.html",
-          "title": "We promoted developers into architects without informing them",
-          "source": "Hacker News RSS",
-          "published": "2026-11-20T18:17:51+00:00",
-          "seen": "2026-11-21T07:15:56.194491+00:00",
           "niche": "software"
         }
       ],

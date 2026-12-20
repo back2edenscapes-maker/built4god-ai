@@ -1,9 +1,10 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-20T12:26:42.667918+00:00
+2026-12-20T21:40:08.782704+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org) (Hacker News RSS, 2026-12-20T17:54:24+00:00)
 - [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data) (Hacker News RSS, 2026-12-20T03:36:13+00:00)
 - [Personal data of 600k Belgians stolen in cyberattack on tax authority](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien) (Hacker News RSS, 2026-12-18T19:22:34+00:00)
 - [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) (Hacker News RSS, 2026-12-18T18:20:59+00:00)
@@ -49,8 +50,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Google will show solo Android developers' phone numbers and addresses](https://support.google.com/googleplay/android-developer/answer/17594752?hl=en) (Hacker News RSS, 2026-11-27T03:11:41+00:00)
 - [These are the gifts developers will actually want](https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
 - [These are the gifts developers will actually want](https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
-- [Show HN: OpenComputer – an open source alternative to Devin](https://github.com/diggerhq/opencomputer) (Hacker News RSS, 2026-11-20T20:19:56+00:00)
-- [We promoted developers into architects without informing them](https://manidoraisamy.com/developer-to-architect.html) (Hacker News RSS, 2026-11-20T18:17:51+00:00)
 ## Workflow planning toolkit — priority 17/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins) (Hacker News RSS, 2026-12-17T22:30:17+00:00)
