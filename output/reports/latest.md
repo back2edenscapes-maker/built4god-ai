@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-19T21:24:26.448655+00:00
+2026-12-20T05:09:48.592095+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -20,9 +20,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Backblaze customers worried of personal data sale/sharing after policy update](https://www.neowin.net/news/backblaze-customers-worried-of-personal-data-salesharing-after-policy-update) (Hacker News RSS, 2026-11-22T15:16:02+00:00)
 - [Data Processing Incidents on Inference Providers](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers) (Hacker News RSS, 2026-11-22T02:14:14+00:00)
 - [FBI reportedly investigating apparent hack of its criminal database](https://www.bbc.com/news/articles/cvze7de86pk3o) (Hacker News RSS, 2026-11-21T10:33:57+00:00)
-- [Visa, Mastercard and JPMorgan Customer Data Leaked by Hackers](https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87) (Hacker News RSS, 2026-11-19T23:32:11+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) (Hacker News RSS, 2026-12-19T22:47:07+00:00)
 - [Capitalism and Inefficient Consumption](https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html) (Hacker News RSS, 2026-12-19T18:19:24+00:00)
 - [DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate](https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate) (Hacker News RSS, 2026-12-18T18:23:29+00:00)
 - [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models) (Hacker News RSS, 2026-12-16T00:36:57+00:00)

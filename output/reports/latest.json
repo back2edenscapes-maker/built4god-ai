@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:24:26.448655+00:00",
+  "generated_at": "2026-12-20T05:09:48.592095+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,7 +12,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 17,
+      "demand_signal_count": 16,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -144,14 +144,6 @@
           "published": "2026-11-21T10:33:57+00:00",
           "seen": "2026-11-22T06:56:14.214315+00:00",
           "niche": "data"
-        },
-        {
-          "url": "https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87",
-          "title": "Visa, Mastercard and JPMorgan Customer Data Leaked by Hackers",
-          "source": "Hacker News RSS",
-          "published": "2026-11-19T23:32:11+00:00",
-          "seen": "2026-11-20T07:22:36.682187+00:00",
-          "niche": "data"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -167,17 +159,25 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 26,
+      "demand_signal_count": 27,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
         {
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "title": "Don't pay Claude API rates",
+          "source": "Hacker News RSS",
+          "published": "2026-12-19T22:47:07+00:00",
+          "seen": "2026-12-20T05:09:43.200327+00:00",
+          "niche": "software"
+        },
+        {
           "url": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
           "title": "Capitalism and Inefficient Consumption",
           "source": "Hacker News RSS",
           "published": "2026-12-19T18:19:24+00:00",
-          "seen": "2026-12-19T21:24:26.271988+00:00",
+          "seen": "2026-12-20T05:09:43.200327+00:00",
           "niche": "software"
         },
         {
