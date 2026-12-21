@@ -1,9 +1,10 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-20T21:40:08.782704+00:00
+2026-12-21T05:46:40.389031+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka) (Hacker News RSS, 2026-12-20T20:53:11+00:00)
 - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org) (Hacker News RSS, 2026-12-20T17:54:24+00:00)
 - [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data) (Hacker News RSS, 2026-12-20T03:36:13+00:00)
 - [Personal data of 600k Belgians stolen in cyberattack on tax authority](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien) (Hacker News RSS, 2026-12-18T19:22:34+00:00)
@@ -24,6 +25,7 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [FBI reportedly investigating apparent hack of its criminal database](https://www.bbc.com/news/articles/cvze7de86pk3o) (Hacker News RSS, 2026-11-21T10:33:57+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) (Hacker News RSS, 2026-12-21T00:50:08+00:00)
 - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) (Hacker News RSS, 2026-12-20T07:48:49+00:00)
 - [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) (Hacker News RSS, 2026-12-19T22:47:07+00:00)
 - [Capitalism and Inefficient Consumption](https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html) (Hacker News RSS, 2026-12-19T18:19:24+00:00)

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:40:08.782704+00:00",
+  "generated_at": "2026-12-21T05:46:40.389031+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,17 +12,25 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 18,
+      "demand_signal_count": 19,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
         {
+          "url": "https://github.com/wojfil/iskierka",
+          "title": "Iskierka \u2013 programming language for synthetic data generation",
+          "source": "Hacker News RSS",
+          "published": "2026-12-20T20:53:11+00:00",
+          "seen": "2026-12-21T05:46:37.676334+00:00",
+          "niche": "data"
+        },
+        {
           "url": "https://luxir.org",
           "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
           "source": "Hacker News RSS",
           "published": "2026-12-20T17:54:24+00:00",
-          "seen": "2026-12-20T21:40:03.116285+00:00",
+          "seen": "2026-12-21T05:46:37.676334+00:00",
           "niche": "data"
         },
         {
@@ -175,11 +183,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 26,
+      "demand_signal_count": 27,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+          "title": "Anthropic's developer backlash has officially broken a GitHub record",
+          "source": "Hacker News RSS",
+          "published": "2026-12-21T00:50:08+00:00",
+          "seen": "2026-12-21T05:46:37.676334+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://colinhacks.com/essays/typescript-content-mappers",
           "title": "TypeScript's new Content Mapper API is a big deal",
