@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:10:46.720408+00:00",
+  "generated_at": "2026-12-22T23:12:13.321957+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,11 +12,27 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 17,
+      "demand_signal_count": 18,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "title": "Claude Opus 5.6 requires data retention by default",
+          "source": "Hacker News RSS",
+          "published": "2026-12-22T17:21:32+00:00",
+          "seen": "2026-12-22T23:12:12.871843+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "source": "GitHub Blog",
+          "published": "2026-12-22T16:00:00+00:00",
+          "seen": "2026-12-22T23:12:12.871843+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://github.com/wojfil/iskierka",
           "title": "Iskierka \u2013 programming language for synthetic data generation",
@@ -144,14 +160,6 @@
           "published": "2026-11-25T18:59:43+00:00",
           "seen": "2026-11-26T08:26:55.459151+00:00",
           "niche": "data"
-        },
-        {
-          "url": "https://www.neowin.net/news/backblaze-customers-worried-of-personal-data-salesharing-after-policy-update",
-          "title": "Backblaze customers worried of personal data sale/sharing after policy update",
-          "source": "Hacker News RSS",
-          "published": "2026-11-22T15:16:02+00:00",
-          "seen": "2026-11-22T19:44:49.265867+00:00",
-          "niche": "data"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -167,11 +175,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 28,
+      "demand_signal_count": 29,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+          "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+          "source": "Hacker News RSS",
+          "published": "2026-12-22T17:56:45+00:00",
+          "seen": "2026-12-22T23:12:12.871843+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://developer.bosch-homecomfortgroup.com",
           "title": "Bosch launches official heat pump APIs for local and remote access",

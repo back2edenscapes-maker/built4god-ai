@@ -1,9 +1,11 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-22T14:10:46.720408+00:00
+2026-12-22T23:12:13.321957+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) (Hacker News RSS, 2026-12-22T17:21:32+00:00)
+- [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream) (GitHub Blog, 2026-12-22T16:00:00+00:00)
 - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka) (Hacker News RSS, 2026-12-20T20:53:11+00:00)
 - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org) (Hacker News RSS, 2026-12-20T17:54:24+00:00)
 - [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data) (Hacker News RSS, 2026-12-20T03:36:13+00:00)
@@ -20,9 +22,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked) (Hacker News RSS, 2026-11-28T22:36:06+00:00)
 - [Show HN: Fuck_data_brokers.py](https://github.com/gary23w/f-ck_data_brokers) (Hacker News RSS, 2026-11-26T18:37:21+00:00)
 - [SpaceX wins FCC approval to deploy 1M orbital data center satellites](https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html) (Hacker News RSS, 2026-11-25T18:59:43+00:00)
-- [Backblaze customers worried of personal data sale/sharing after policy update](https://www.neowin.net/news/backblaze-customers-worried-of-personal-data-salesharing-after-policy-update) (Hacker News RSS, 2026-11-22T15:16:02+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit) (Hacker News RSS, 2026-12-22T17:56:45+00:00)
 - [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com) (Hacker News RSS, 2026-12-22T11:36:06+00:00)
 - [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) (Hacker News RSS, 2026-12-21T00:50:08+00:00)
 - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) (Hacker News RSS, 2026-12-20T07:48:49+00:00)
