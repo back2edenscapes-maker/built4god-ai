@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:41:56.612743+00:00",
+  "generated_at": "2026-12-22T14:10:46.720408+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,7 +12,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 18,
+      "demand_signal_count": 17,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -152,14 +152,6 @@
           "published": "2026-11-22T15:16:02+00:00",
           "seen": "2026-11-22T19:44:49.265867+00:00",
           "niche": "data"
-        },
-        {
-          "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers",
-          "title": "Data Processing Incidents on Inference Providers",
-          "source": "Hacker News RSS",
-          "published": "2026-11-22T02:14:14+00:00",
-          "seen": "2026-11-22T19:44:49.265867+00:00",
-          "niche": "data"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -175,11 +167,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 27,
+      "demand_signal_count": 28,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://developer.bosch-homecomfortgroup.com",
+          "title": "Bosch launches official heat pump APIs for local and remote access",
+          "source": "Hacker News RSS",
+          "published": "2026-12-22T11:36:06+00:00",
+          "seen": "2026-12-22T14:10:46.322898+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
           "title": "Anthropic's developer backlash has officially broken a GitHub record",

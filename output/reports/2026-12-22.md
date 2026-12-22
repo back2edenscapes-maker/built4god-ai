@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-22T00:41:56.612743+00:00
+2026-12-22T14:10:46.720408+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -21,9 +21,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Show HN: Fuck_data_brokers.py](https://github.com/gary23w/f-ck_data_brokers) (Hacker News RSS, 2026-11-26T18:37:21+00:00)
 - [SpaceX wins FCC approval to deploy 1M orbital data center satellites](https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html) (Hacker News RSS, 2026-11-25T18:59:43+00:00)
 - [Backblaze customers worried of personal data sale/sharing after policy update](https://www.neowin.net/news/backblaze-customers-worried-of-personal-data-salesharing-after-policy-update) (Hacker News RSS, 2026-11-22T15:16:02+00:00)
-- [Data Processing Incidents on Inference Providers](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers) (Hacker News RSS, 2026-11-22T02:14:14+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com) (Hacker News RSS, 2026-12-22T11:36:06+00:00)
 - [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) (Hacker News RSS, 2026-12-21T00:50:08+00:00)
 - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) (Hacker News RSS, 2026-12-20T07:48:49+00:00)
 - [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) (Hacker News RSS, 2026-12-19T22:47:07+00:00)
