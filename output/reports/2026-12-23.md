@@ -1,9 +1,10 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-23T13:54:58.588236+00:00
+2026-12-23T23:03:11.221838+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Anthropic removed criticism of the company from Claude's pretraining data [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) (Hacker News RSS, 2026-12-23T14:17:17+00:00)
 - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) (Hacker News RSS, 2026-12-23T00:28:03+00:00)
 - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) (Hacker News RSS, 2026-12-22T17:21:32+00:00)
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream) (GitHub Blog, 2026-12-22T16:00:00+00:00)
@@ -54,8 +55,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Google will show solo Android developers' phone numbers and addresses](https://support.google.com/googleplay/android-developer/answer/17594752?hl=en) (Hacker News RSS, 2026-11-27T03:11:41+00:00)
 - [These are the gifts developers will actually want](https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
 - [These are the gifts developers will actually want](https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
-## Workflow planning toolkit — priority 17/30
+## Workflow planning toolkit — priority 18/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Is technological stagnation behind construction's poor productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind) (Hacker News RSS, 2026-12-23T14:52:28+00:00)
 - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins) (Hacker News RSS, 2026-12-17T22:30:17+00:00)
 
 ## Source errors

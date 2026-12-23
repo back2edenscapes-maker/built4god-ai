@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:54:58.588236+00:00",
+  "generated_at": "2026-12-23T23:03:11.221838+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,11 +12,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 19,
+      "demand_signal_count": 20,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+          "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+          "source": "Hacker News RSS",
+          "published": "2026-12-23T14:17:17+00:00",
+          "seen": "2026-12-23T23:03:07.560548+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://news.ycombinator.com/item?id=51016411",
           "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
@@ -38,7 +46,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-23T13:54:58.298048+00:00",
+          "seen": "2026-12-23T23:03:07.560548+00:00",
           "niche": "data"
         },
         {
@@ -426,7 +434,7 @@
     {
       "id": "workflow",
       "title": "Workflow planning toolkit",
-      "score": 17,
+      "score": 18,
       "dimensions_1_to_5": {
         "startup_cost": 5,
         "competition": 1,
@@ -434,11 +442,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 1,
+      "demand_signal_count": 2,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+          "title": "Is technological stagnation behind construction's poor productivity?",
+          "source": "Hacker News RSS",
+          "published": "2026-12-23T14:52:28+00:00",
+          "seen": "2026-12-23T23:03:07.560548+00:00",
+          "niche": "workflow"
+        },
         {
           "url": "https://lukstei.com/dsh-plugins",
           "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
