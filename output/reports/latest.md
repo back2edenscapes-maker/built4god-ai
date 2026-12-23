@@ -1,9 +1,10 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-22T23:12:13.321957+00:00
+2026-12-23T06:07:32.184250+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) (Hacker News RSS, 2026-12-23T00:28:03+00:00)
 - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) (Hacker News RSS, 2026-12-22T17:21:32+00:00)
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream) (GitHub Blog, 2026-12-22T16:00:00+00:00)
 - [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka) (Hacker News RSS, 2026-12-20T20:53:11+00:00)
