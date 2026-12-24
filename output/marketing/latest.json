@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:48:27.578933+00:00",
+  "generated_at": "2026-12-24T15:43:05.715972+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -76,7 +76,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-23T15:48:27.579330+00:00",
+          "seen": "2026-12-24T15:43:05.716386+00:00",
           "niche": "data"
         },
         {
@@ -141,11 +141,27 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 20,
+      "demand_signal_count": 22,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+          "title": "Samsung moves SmartThings API access behind paywall",
+          "source": "Hacker News RSS",
+          "published": "2026-12-24T08:12:25+00:00",
+          "seen": "2026-12-24T15:43:05.716386+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://martinfowler.com/fragments/2026-12-21.html",
+          "title": "Notes from the Thoughtworks Future of Software Development Retreat",
+          "source": "Hacker News RSS",
+          "published": "2026-12-24T07:52:25+00:00",
+          "seen": "2026-12-24T15:43:05.716386+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://developer.bosch-homecomfortgroup.com",
           "title": "Bosch launches official heat pump APIs for local and remote access",
