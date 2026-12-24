@@ -1,9 +1,10 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-24T14:02:44.717203+00:00
+2026-12-24T22:59:55.810401+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [French court forces public DNS providers to censor data visualization site [pdf]](https://mafrance.app/jugementOVMF.pdf) (Hacker News RSS, 2026-12-24T12:13:57+00:00)
 - [Anthropic removed criticism of the company from Claude's pretraining data [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) (Hacker News RSS, 2026-12-23T14:17:17+00:00)
 - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) (Hacker News RSS, 2026-12-23T00:28:03+00:00)
 - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) (Hacker News RSS, 2026-12-22T17:21:32+00:00)
@@ -26,6 +27,7 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [SpaceX wins FCC approval to deploy 1M orbital data center satellites](https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html) (Hacker News RSS, 2026-11-25T18:59:43+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [The App Store and the end of software scarcity](https://www.manton.org/2026/12/24/the-app-store-and-the.html) (Hacker News RSS, 2026-12-24T17:56:56+00:00)
 - [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942) (Hacker News RSS, 2026-12-24T08:12:25+00:00)
 - [Notes from the Thoughtworks Future of Software Development Retreat](https://martinfowler.com/fragments/2026-12-21.html) (Hacker News RSS, 2026-12-24T07:52:25+00:00)
 - [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit) (Hacker News RSS, 2026-12-22T17:56:45+00:00)
@@ -55,8 +57,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory) (Hacker News RSS, 2026-11-29T23:36:19+00:00)
 - [Google will soon share Android developers' addresses publicly](https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly) (Hacker News RSS, 2026-11-28T14:23:44+00:00)
 - [Google will show solo Android developers' phone numbers and addresses](https://support.google.com/googleplay/android-developer/answer/17594752?hl=en) (Hacker News RSS, 2026-11-27T03:11:41+00:00)
-- [These are the gifts developers will actually want](https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
-- [These are the gifts developers will actually want](https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
 ## Workflow planning toolkit — priority 19/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [Ironies of Automation [pdf] (1983)](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf) (Hacker News RSS, 2026-12-23T21:53:41+00:00)
