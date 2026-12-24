@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-23T23:03:11.221838+00:00
+2026-12-24T06:13:55.651828+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -55,8 +55,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Google will show solo Android developers' phone numbers and addresses](https://support.google.com/googleplay/android-developer/answer/17594752?hl=en) (Hacker News RSS, 2026-11-27T03:11:41+00:00)
 - [These are the gifts developers will actually want](https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
 - [These are the gifts developers will actually want](https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want) (GitHub Blog, 2026-11-24T16:00:00+00:00)
-## Workflow planning toolkit — priority 18/30
+## Workflow planning toolkit — priority 19/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Ironies of Automation [pdf] (1983)](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf) (Hacker News RSS, 2026-12-23T21:53:41+00:00)
 - [Is technological stagnation behind construction's poor productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind) (Hacker News RSS, 2026-12-23T14:52:28+00:00)
 - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins) (Hacker News RSS, 2026-12-17T22:30:17+00:00)
 
