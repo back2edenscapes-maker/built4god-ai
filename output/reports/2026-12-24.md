@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-24T06:13:55.651828+00:00
+2026-12-24T14:02:44.717203+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -26,6 +26,8 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [SpaceX wins FCC approval to deploy 1M orbital data center satellites](https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html) (Hacker News RSS, 2026-11-25T18:59:43+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942) (Hacker News RSS, 2026-12-24T08:12:25+00:00)
+- [Notes from the Thoughtworks Future of Software Development Retreat](https://martinfowler.com/fragments/2026-12-21.html) (Hacker News RSS, 2026-12-24T07:52:25+00:00)
 - [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit) (Hacker News RSS, 2026-12-22T17:56:45+00:00)
 - [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com) (Hacker News RSS, 2026-12-22T11:36:06+00:00)
 - [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) (Hacker News RSS, 2026-12-21T00:50:08+00:00)
