@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:43:05.715972+00:00",
+  "generated_at": "2026-12-25T15:44:33.992547+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -66,17 +66,33 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 7,
+      "demand_signal_count": 9,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
         {
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T05:34:38+00:00",
+          "seen": "2026-12-25T15:44:33.992888+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+          "title": "Zerotier Data Security Incident",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T02:49:27+00:00",
+          "seen": "2026-12-25T15:44:33.992888+00:00",
+          "niche": "data"
+        },
+        {
           "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-24T15:43:05.716386+00:00",
+          "seen": "2026-12-25T15:44:33.992888+00:00",
           "niche": "data"
         },
         {
@@ -141,11 +157,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 22,
+      "demand_signal_count": 21,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://grugbrain.dev",
+          "title": "The Grug Brained Developer",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T13:35:44+00:00",
+          "seen": "2026-12-25T15:44:33.992888+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
           "title": "Samsung moves SmartThings API access behind paywall",
@@ -305,22 +329,6 @@
           "published": "2026-11-27T03:11:41+00:00",
           "seen": "2026-11-27T18:12:09.703735+00:00",
           "niche": "software"
-        },
-        {
-          "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want",
-          "title": "These are the gifts developers will actually want",
-          "source": "GitHub Blog",
-          "published": "2026-11-24T16:00:00+00:00",
-          "seen": "2026-11-30T21:26:53.760476+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want",
-          "title": "These are the gifts developers will actually want",
-          "source": "GitHub Blog",
-          "published": "2026-11-24T16:00:00+00:00",
-          "seen": "2026-12-09T23:28:06.846865+00:00",
-          "niche": "software"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -328,7 +336,7 @@
     {
       "id": "workflow",
       "title": "Workflow planning toolkit",
-      "score": 17,
+      "score": 18,
       "dimensions_1_to_5": {
         "startup_cost": 5,
         "competition": 1,
@@ -336,11 +344,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 1,
+      "demand_signal_count": 2,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://regolith-desktop.com",
+          "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T06:44:12+00:00",
+          "seen": "2026-12-25T15:44:33.992888+00:00",
+          "niche": "workflow"
+        },
         {
           "url": "https://lukstei.com/dsh-plugins",
           "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
