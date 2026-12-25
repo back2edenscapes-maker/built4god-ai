@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:56:11.166718+00:00",
+  "generated_at": "2026-12-25T22:59:18.137572+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -17,6 +17,14 @@
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://news.ycombinator.com/item?id=51050386",
+          "title": "Ask HN: Cyberattacks and data breaches \u2013 what do you do?",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T15:19:36+00:00",
+          "seen": "2026-12-25T22:59:17.663275+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
           "title": "Opus had silently removed full protein sequences from our mutation SFT data",
@@ -70,7 +78,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-25T13:56:08.622397+00:00",
+          "seen": "2026-12-25T22:59:17.663275+00:00",
           "niche": "data"
         },
         {
@@ -192,14 +200,6 @@
           "published": "2026-11-26T18:37:21+00:00",
           "seen": "2026-11-27T08:41:21.650583+00:00",
           "niche": "data"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
-          "title": "SpaceX wins FCC approval to deploy 1M orbital data center satellites",
-          "source": "Hacker News RSS",
-          "published": "2026-11-25T18:59:43+00:00",
-          "seen": "2026-11-26T08:26:55.459151+00:00",
-          "niche": "data"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -215,11 +215,27 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 30,
+      "demand_signal_count": 32,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
+          "title": "Is Your API Latin or Mandarin?",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T17:56:10+00:00",
+          "seen": "2026-12-25T22:59:17.663275+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+          "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T14:59:14+00:00",
+          "seen": "2026-12-25T22:59:17.663275+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
           "title": "The App Store and the end of software scarcity",

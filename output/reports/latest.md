@@ -1,9 +1,10 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-25T13:56:11.166718+00:00
+2026-12-25T22:59:18.137572+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Ask HN: Cyberattacks and data breaches – what do you do?](https://news.ycombinator.com/item?id=51050386) (Hacker News RSS, 2026-12-25T15:19:36+00:00)
 - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671) (Hacker News RSS, 2026-12-25T05:34:38+00:00)
 - [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB) (Hacker News RSS, 2026-12-25T02:49:27+00:00)
 - [French court forces public DNS providers to censor data visualization site [pdf]](https://mafrance.app/jugementOVMF.pdf) (Hacker News RSS, 2026-12-24T12:13:57+00:00)
@@ -26,9 +27,10 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) (Hacker News RSS, 2026-11-29T17:26:09+00:00)
 - [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked) (Hacker News RSS, 2026-11-28T22:36:06+00:00)
 - [Show HN: Fuck_data_brokers.py](https://github.com/gary23w/f-ck_data_brokers) (Hacker News RSS, 2026-11-26T18:37:21+00:00)
-- [SpaceX wins FCC approval to deploy 1M orbital data center satellites](https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html) (Hacker News RSS, 2026-11-25T18:59:43+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Is Your API Latin or Mandarin?](https://truelathe.com/blog/is-your-API-Latin-or-Mandarin) (Hacker News RSS, 2026-12-25T17:56:10+00:00)
+- [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a) (Hacker News RSS, 2026-12-25T14:59:14+00:00)
 - [The App Store and the end of software scarcity](https://www.manton.org/2026/12/24/the-app-store-and-the.html) (Hacker News RSS, 2026-12-24T17:56:56+00:00)
 - [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942) (Hacker News RSS, 2026-12-24T08:12:25+00:00)
 - [Notes from the Thoughtworks Future of Software Development Retreat](https://martinfowler.com/fragments/2026-12-21.html) (Hacker News RSS, 2026-12-24T07:52:25+00:00)
