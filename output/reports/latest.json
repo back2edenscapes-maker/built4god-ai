@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:11:53.231962+00:00",
+  "generated_at": "2026-12-25T13:56:11.166718+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,17 +12,25 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 22,
+      "demand_signal_count": 23,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
         {
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T05:34:38+00:00",
+          "seen": "2026-12-25T13:56:08.622397+00:00",
+          "niche": "data"
+        },
+        {
           "url": "https://status.zerotier.com/posts/details/PEAUZTB",
           "title": "Zerotier Data Security Incident",
           "source": "Hacker News RSS",
           "published": "2026-12-25T02:49:27+00:00",
-          "seen": "2026-12-25T06:11:52.791728+00:00",
+          "seen": "2026-12-25T13:56:08.622397+00:00",
           "niche": "data"
         },
         {
@@ -62,7 +70,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-25T06:11:52.791728+00:00",
+          "seen": "2026-12-25T13:56:08.622397+00:00",
           "niche": "data"
         },
         {
@@ -458,7 +466,7 @@
     {
       "id": "workflow",
       "title": "Workflow planning toolkit",
-      "score": 19,
+      "score": 20,
       "dimensions_1_to_5": {
         "startup_cost": 5,
         "competition": 1,
@@ -466,11 +474,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 3,
+      "demand_signal_count": 4,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://regolith-desktop.com",
+          "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T06:44:12+00:00",
+          "seen": "2026-12-25T13:56:08.622397+00:00",
+          "niche": "workflow"
+        },
         {
           "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
           "title": "Ironies of Automation [pdf] (1983)",
