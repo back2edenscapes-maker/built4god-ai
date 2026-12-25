@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:59:55.810401+00:00",
+  "generated_at": "2026-12-25T06:11:53.231962+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,11 +12,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 21,
+      "demand_signal_count": 22,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+          "title": "Zerotier Data Security Incident",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T02:49:27+00:00",
+          "seen": "2026-12-25T06:11:52.791728+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://mafrance.app/jugementOVMF.pdf",
           "title": "French court forces public DNS providers to censor data visualization site [pdf]",
@@ -54,7 +62,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-24T22:59:32.743170+00:00",
+          "seen": "2026-12-25T06:11:52.791728+00:00",
           "niche": "data"
         },
         {
@@ -209,7 +217,7 @@
           "title": "The App Store and the end of software scarcity",
           "source": "Hacker News RSS",
           "published": "2026-12-24T17:56:56+00:00",
-          "seen": "2026-12-24T22:59:32.743170+00:00",
+          "seen": "2026-12-25T06:11:52.791728+00:00",
           "niche": "software"
         },
         {

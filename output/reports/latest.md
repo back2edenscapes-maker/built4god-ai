@@ -1,9 +1,10 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-24T22:59:55.810401+00:00
+2026-12-25T06:11:53.231962+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB) (Hacker News RSS, 2026-12-25T02:49:27+00:00)
 - [French court forces public DNS providers to censor data visualization site [pdf]](https://mafrance.app/jugementOVMF.pdf) (Hacker News RSS, 2026-12-24T12:13:57+00:00)
 - [Anthropic removed criticism of the company from Claude's pretraining data [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) (Hacker News RSS, 2026-12-23T14:17:17+00:00)
 - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) (Hacker News RSS, 2026-12-23T00:28:03+00:00)
