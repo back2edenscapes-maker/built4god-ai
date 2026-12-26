@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:44:33.992547+00:00",
+  "generated_at": "2026-12-26T14:55:03.925299+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -66,11 +66,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 9,
+      "demand_signal_count": 10,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+          "title": "Lost our home in Georgia to eminent domain for a data center",
+          "source": "Hacker News RSS",
+          "published": "2026-12-26T13:05:59+00:00",
+          "seen": "2026-12-26T14:55:03.925627+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
           "title": "Opus had silently removed full protein sequences from our mutation SFT data",
@@ -92,7 +100,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-25T15:44:33.992888+00:00",
+          "seen": "2026-12-26T14:55:03.925627+00:00",
           "niche": "data"
         },
         {
