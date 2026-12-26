@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:14:48.442882+00:00",
+  "generated_at": "2026-12-26T21:55:48.925258+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,7 +12,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 23,
+      "demand_signal_count": 22,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -78,7 +78,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-26T13:14:47.089754+00:00",
+          "seen": "2026-12-26T21:55:47.212263+00:00",
           "niche": "data"
         },
         {
@@ -191,14 +191,6 @@
           "source": "Hacker News RSS",
           "published": "2026-11-28T22:36:06+00:00",
           "seen": "2026-11-29T07:34:42.600981+00:00",
-          "niche": "data"
-        },
-        {
-          "url": "https://github.com/gary23w/f-ck_data_brokers",
-          "title": "Show HN: Fuck_data_brokers.py",
-          "source": "Hacker News RSS",
-          "published": "2026-11-26T18:37:21+00:00",
-          "seen": "2026-11-27T08:41:21.650583+00:00",
           "niche": "data"
         }
       ],

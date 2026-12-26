@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-26T13:14:48.442882+00:00
+2026-12-26T21:55:48.925258+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -26,7 +26,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks) (Hacker News RSS, 2026-12-06T22:59:51+00:00)
 - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) (Hacker News RSS, 2026-11-29T17:26:09+00:00)
 - [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked) (Hacker News RSS, 2026-11-28T22:36:06+00:00)
-- [Show HN: Fuck_data_brokers.py](https://github.com/gary23w/f-ck_data_brokers) (Hacker News RSS, 2026-11-26T18:37:21+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [Is Your API Latin or Mandarin?](https://truelathe.com/blog/is-your-API-Latin-or-Mandarin) (Hacker News RSS, 2026-12-25T17:56:10+00:00)
