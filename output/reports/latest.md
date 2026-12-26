@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-25T22:59:18.137572+00:00
+2026-12-26T06:00:18.061298+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -69,7 +69,7 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins) (Hacker News RSS, 2026-12-17T22:30:17+00:00)
 
 ## Source errors
-[]
+[{"source": "Hacker News RSS", "error": "TimeoutError: The read operation timed out"}]
 
 ## Recorded revenue
 []
