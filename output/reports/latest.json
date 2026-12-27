@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:52:13.151053+00:00",
+  "generated_at": "2026-12-27T13:26:45.075146+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,11 +12,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 22,
+      "demand_signal_count": 23,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+          "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+          "source": "Hacker News RSS",
+          "published": "2026-12-27T02:28:47+00:00",
+          "seen": "2026-12-27T13:26:44.761197+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://news.ycombinator.com/item?id=51050386",
           "title": "Ask HN: Cyberattacks and data breaches \u2013 what do you do?",
@@ -78,7 +86,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-27T05:52:12.589830+00:00",
+          "seen": "2026-12-27T13:26:44.761197+00:00",
           "niche": "data"
         },
         {
@@ -207,11 +215,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 31,
+      "demand_signal_count": 32,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "source": "Hacker News RSS",
+          "published": "2026-12-27T04:46:00+00:00",
+          "seen": "2026-12-27T13:26:44.761197+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
           "title": "Is Your API Latin or Mandarin?",

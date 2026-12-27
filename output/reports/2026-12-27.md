@@ -1,9 +1,10 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-27T05:52:13.151053+00:00
+2026-12-27T13:26:45.075146+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Offline 2026 IRS Schedule C bank CSV categorizer](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer) (Hacker News RSS, 2026-12-27T02:28:47+00:00)
 - [Ask HN: Cyberattacks and data breaches – what do you do?](https://news.ycombinator.com/item?id=51050386) (Hacker News RSS, 2026-12-25T15:19:36+00:00)
 - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671) (Hacker News RSS, 2026-12-25T05:34:38+00:00)
 - [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB) (Hacker News RSS, 2026-12-25T02:49:27+00:00)
@@ -28,6 +29,7 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked) (Hacker News RSS, 2026-11-28T22:36:06+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) (Hacker News RSS, 2026-12-27T04:46:00+00:00)
 - [Is Your API Latin or Mandarin?](https://truelathe.com/blog/is-your-API-Latin-or-Mandarin) (Hacker News RSS, 2026-12-25T17:56:10+00:00)
 - [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a) (Hacker News RSS, 2026-12-25T14:59:14+00:00)
 - [The App Store and the end of software scarcity](https://www.manton.org/2026/12/24/the-app-store-and-the.html) (Hacker News RSS, 2026-12-24T17:56:56+00:00)
