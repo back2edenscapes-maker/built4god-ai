@@ -1,5 +1,5 @@
 # Weekly customer acquisition scorecard
-2026-12-26T14:55:09.562Z
+2026-12-27T15:22:05.859Z
 
 Week: 2026-12-21T00:00:00+00:00 to 2026-12-28T00:00:00+00:00 (end excluded).
 Partial until a full week has elapsed since analytics activation. QA/bots/reloads can be included.

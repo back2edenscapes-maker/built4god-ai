@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:55:03.925299+00:00",
+  "generated_at": "2026-12-27T15:21:59.525306+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -66,11 +66,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 10,
+      "demand_signal_count": 11,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+          "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+          "source": "Hacker News RSS",
+          "published": "2026-12-27T02:28:47+00:00",
+          "seen": "2026-12-27T15:21:59.525698+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
           "title": "Lost our home in Georgia to eminent domain for a data center",
@@ -100,7 +108,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-26T14:55:03.925627+00:00",
+          "seen": "2026-12-27T15:21:59.525698+00:00",
           "niche": "data"
         },
         {
@@ -170,6 +178,14 @@
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "source": "Hacker News RSS",
+          "published": "2026-12-27T04:46:00+00:00",
+          "seen": "2026-12-27T15:21:59.525698+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://grugbrain.dev",
           "title": "The Grug Brained Developer",
@@ -328,14 +344,6 @@
           "source": "Hacker News RSS",
           "published": "2026-11-30T15:33:41+00:00",
           "seen": "2026-11-30T21:26:53.760476+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en",
-          "title": "Google will show solo Android developers' phone numbers and addresses",
-          "source": "Hacker News RSS",
-          "published": "2026-11-27T03:11:41+00:00",
-          "seen": "2026-11-27T18:12:09.703735+00:00",
           "niche": "software"
         }
       ],
