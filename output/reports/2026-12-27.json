@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:26:45.075146+00:00",
+  "generated_at": "2026-12-27T22:21:36.894061+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -86,7 +86,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-27T13:26:44.761197+00:00",
+          "seen": "2026-12-27T22:21:16.660565+00:00",
           "niche": "data"
         },
         {
@@ -215,11 +215,35 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 32,
+      "demand_signal_count": 35,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+          "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+          "source": "Hacker News RSS",
+          "published": "2026-12-27T16:16:26+00:00",
+          "seen": "2026-12-27T22:21:16.660565+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51073954",
+          "title": "Ask HN: What software is made by humans?",
+          "source": "Hacker News RSS",
+          "published": "2026-12-27T14:08:15+00:00",
+          "seen": "2026-12-27T22:21:16.660565+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://tinyapps.org",
+          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+          "source": "Hacker News RSS",
+          "published": "2026-12-27T13:45:12+00:00",
+          "seen": "2026-12-27T22:21:16.660565+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
           "title": "Intel GPU D270: Software Ready for Evolving AI Models",

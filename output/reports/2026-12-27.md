@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-27T13:26:45.075146+00:00
+2026-12-27T22:21:36.894061+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -29,6 +29,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked) (Hacker News RSS, 2026-11-28T22:36:06+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Jucheware: The Everyday Software of North Korean IT Workers [video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers) (Hacker News RSS, 2026-12-27T16:16:26+00:00)
+- [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954) (Hacker News RSS, 2026-12-27T14:08:15+00:00)
+- [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org) (Hacker News RSS, 2026-12-27T13:45:12+00:00)
 - [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) (Hacker News RSS, 2026-12-27T04:46:00+00:00)
 - [Is Your API Latin or Mandarin?](https://truelathe.com/blog/is-your-API-Latin-or-Mandarin) (Hacker News RSS, 2026-12-25T17:56:10+00:00)
 - [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a) (Hacker News RSS, 2026-12-25T14:59:14+00:00)
