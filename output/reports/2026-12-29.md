@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-29T07:15:37.218481+00:00
+2026-12-29T20:01:36.969927+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -25,9 +25,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Australia Post hacked, data of 5M customers accessed](https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html) (Hacker News RSS, 2026-12-08T15:15:31+00:00)
 - [Data centers in space don't work](https://postquantum.com/quantum-computing/quantum-ai-data-centers-space) (Hacker News RSS, 2026-12-07T00:02:37+00:00)
 - [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks) (Hacker News RSS, 2026-12-06T22:59:51+00:00)
-- [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) (Hacker News RSS, 2026-11-29T17:26:09+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html) (Hacker News RSS, 2026-12-29T15:20:13+00:00)
 - [Jucheware: The Everyday Software of North Korean IT Workers [video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers) (Hacker News RSS, 2026-12-27T16:16:26+00:00)
 - [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954) (Hacker News RSS, 2026-12-27T14:08:15+00:00)
 - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org) (Hacker News RSS, 2026-12-27T13:45:12+00:00)
