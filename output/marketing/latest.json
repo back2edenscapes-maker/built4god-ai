@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:02:48.254384+00:00",
+  "generated_at": "2026-12-29T16:33:06.424419+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -66,11 +66,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 11,
+      "demand_signal_count": 12,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+          "title": "Anthropic under fire for hoovering up metadata on Claude users",
+          "source": "Hacker News RSS",
+          "published": "2026-12-29T05:03:20+00:00",
+          "seen": "2026-12-29T16:33:06.424741+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
           "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
@@ -108,7 +116,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-28T19:02:48.254754+00:00",
+          "seen": "2026-12-29T16:33:06.424741+00:00",
           "niche": "data"
         },
         {
@@ -173,11 +181,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 22,
+      "demand_signal_count": 23,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+          "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+          "source": "Hacker News RSS",
+          "published": "2026-12-29T15:20:13+00:00",
+          "seen": "2026-12-29T16:33:06.424741+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://fastapi.tiangolo.com/tutorial/mcp",
           "title": "FastAPI now supports MCP (powered by FastMCP)",
