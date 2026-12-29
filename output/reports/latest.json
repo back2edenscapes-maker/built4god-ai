@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:33:41.640277+00:00",
+  "generated_at": "2026-12-29T07:15:37.218481+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,7 +12,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 23,
+      "demand_signal_count": 22,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -86,7 +86,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-28T22:33:34.124689+00:00",
+          "seen": "2026-12-29T07:15:25.916238+00:00",
           "niche": "data"
         },
         {
@@ -191,14 +191,6 @@
           "source": "Hacker News RSS",
           "published": "2026-11-29T17:26:09+00:00",
           "seen": "2026-11-29T20:37:08.403178+00:00",
-          "niche": "data"
-        },
-        {
-          "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
-          "title": "Leaked Rosstat data reveals 500k Russian war dead",
-          "source": "Hacker News RSS",
-          "published": "2026-11-28T22:36:06+00:00",
-          "seen": "2026-11-29T07:34:42.600981+00:00",
           "niche": "data"
         }
       ],

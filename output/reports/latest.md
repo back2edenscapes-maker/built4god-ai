@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-28T22:33:41.640277+00:00
+2026-12-29T07:15:37.218481+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -26,7 +26,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Data centers in space don't work](https://postquantum.com/quantum-computing/quantum-ai-data-centers-space) (Hacker News RSS, 2026-12-07T00:02:37+00:00)
 - [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks) (Hacker News RSS, 2026-12-06T22:59:51+00:00)
 - [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) (Hacker News RSS, 2026-11-29T17:26:09+00:00)
-- [Leaked Rosstat data reveals 500k Russian war dead](https://en.zona.media/article/2026/11/23/rosstat_leaked) (Hacker News RSS, 2026-11-28T22:36:06+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [Jucheware: The Everyday Software of North Korean IT Workers [video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers) (Hacker News RSS, 2026-12-27T16:16:26+00:00)
