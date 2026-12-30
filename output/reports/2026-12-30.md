@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-30T06:38:26.887147+00:00
+2026-12-30T19:37:39.430548+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -27,6 +27,7 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks) (Hacker News RSS, 2026-12-06T22:59:51+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Software Isn't Having a Comeback. Cybersecurity Is](https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is) (Hacker News RSS, 2026-12-30T17:47:11+00:00)
 - [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html) (Hacker News RSS, 2026-12-29T15:20:13+00:00)
 - [Jucheware: The Everyday Software of North Korean IT Workers [video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers) (Hacker News RSS, 2026-12-27T16:16:26+00:00)
 - [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954) (Hacker News RSS, 2026-12-27T14:08:15+00:00)
@@ -58,11 +59,9 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [The Uberization of Software](https://lsrx.net/blog/the-uberization-of-software) (Hacker News RSS, 2026-12-02T20:32:14+00:00)
 - [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss) (Hacker News RSS, 2026-12-02T18:51:35+00:00)
 - [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal) (Hacker News RSS, 2026-11-30T19:40:15+00:00)
-- [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic) (Hacker News RSS, 2026-11-30T19:15:22+00:00)
-- [Private vulnerability reporting is reshaping open source security on GitHub](https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github) (GitHub Blog, 2026-11-30T16:00:00+00:00)
-- [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github) (GitHub Blog, 2026-11-30T16:00:00+00:00)
-## Workflow planning toolkit — priority 20/30
+## Workflow planning toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026) (GitHub Blog, 2026-12-30T16:00:00+00:00)
 - [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com) (Hacker News RSS, 2026-12-25T06:44:12+00:00)
 - [Ironies of Automation [pdf] (1983)](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf) (Hacker News RSS, 2026-12-23T21:53:41+00:00)
 - [Is technological stagnation behind construction's poor productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind) (Hacker News RSS, 2026-12-23T14:52:28+00:00)

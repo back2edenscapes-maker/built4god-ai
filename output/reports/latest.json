@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:38:26.887147+00:00",
+  "generated_at": "2026-12-30T19:37:39.430548+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -86,7 +86,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-30T06:38:18.825252+00:00",
+          "seen": "2026-12-30T19:37:35.533536+00:00",
           "niche": "data"
         },
         {
@@ -199,11 +199,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 34,
+      "demand_signal_count": 32,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is",
+          "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+          "source": "Hacker News RSS",
+          "published": "2026-12-30T17:47:11+00:00",
+          "seen": "2026-12-30T19:37:35.533536+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
           "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
@@ -451,30 +459,6 @@
           "published": "2026-11-30T19:40:15+00:00",
           "seen": "2026-12-01T02:18:22.410671+00:00",
           "niche": "software"
-        },
-        {
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic",
-          "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
-          "source": "Hacker News RSS",
-          "published": "2026-11-30T19:15:22+00:00",
-          "seen": "2026-12-01T02:18:22.410671+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
-          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-          "source": "GitHub Blog",
-          "published": "2026-11-30T16:00:00+00:00",
-          "seen": "2026-12-01T02:18:22.410671+00:00",
-          "niche": "software"
-        },
-        {
-          "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
-          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-          "source": "GitHub Blog",
-          "published": "2026-11-30T16:00:00+00:00",
-          "seen": "2026-12-16T08:38:35.388408+00:00",
-          "niche": "software"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -482,7 +466,7 @@
     {
       "id": "workflow",
       "title": "Workflow planning toolkit",
-      "score": 20,
+      "score": 21,
       "dimensions_1_to_5": {
         "startup_cost": 5,
         "competition": 1,
@@ -490,11 +474,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 4,
+      "demand_signal_count": 5,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "source": "GitHub Blog",
+          "published": "2026-12-30T16:00:00+00:00",
+          "seen": "2026-12-30T19:37:35.533536+00:00",
+          "niche": "workflow"
+        },
         {
           "url": "https://regolith-desktop.com",
           "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
