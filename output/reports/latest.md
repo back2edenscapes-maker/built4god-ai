@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-29T20:01:36.969927+00:00
+2026-12-30T06:38:26.887147+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -61,7 +61,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Philip Emanuel Weidmann, developer of Heretic, found dead](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic) (Hacker News RSS, 2026-11-30T19:15:22+00:00)
 - [Private vulnerability reporting is reshaping open source security on GitHub](https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github) (GitHub Blog, 2026-11-30T16:00:00+00:00)
 - [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github) (GitHub Blog, 2026-11-30T16:00:00+00:00)
-- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory) (Hacker News RSS, 2026-11-29T23:36:19+00:00)
 ## Workflow planning toolkit — priority 20/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com) (Hacker News RSS, 2026-12-25T06:44:12+00:00)
