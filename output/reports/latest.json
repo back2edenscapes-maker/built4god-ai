@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:37:39.430548+00:00",
+  "generated_at": "2026-12-31T06:33:09.823449+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,11 +12,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 21,
+      "demand_signal_count": 22,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://declauding.org",
+          "title": "Request Your Claude Data",
+          "source": "Hacker News RSS",
+          "published": "2026-12-31T04:22:03+00:00",
+          "seen": "2026-12-31T06:33:09.255220+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
           "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
@@ -86,7 +94,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-30T19:37:35.533536+00:00",
+          "seen": "2026-12-31T06:33:09.255220+00:00",
           "niche": "data"
         },
         {
@@ -199,7 +207,7 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 32,
+      "demand_signal_count": 31,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
@@ -451,14 +459,6 @@
           "published": "2026-12-02T18:51:35+00:00",
           "seen": "2026-12-03T07:33:46.510879+00:00",
           "niche": "software"
-        },
-        {
-          "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
-          "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
-          "source": "Hacker News RSS",
-          "published": "2026-11-30T19:40:15+00:00",
-          "seen": "2026-12-01T02:18:22.410671+00:00",
-          "niche": "software"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -484,7 +484,7 @@
           "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
           "source": "GitHub Blog",
           "published": "2026-12-30T16:00:00+00:00",
-          "seen": "2026-12-30T19:37:35.533536+00:00",
+          "seen": "2026-12-31T06:33:09.255220+00:00",
           "niche": "workflow"
         },
         {

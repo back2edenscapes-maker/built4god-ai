@@ -1,9 +1,10 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-30T19:37:39.430548+00:00
+2026-12-31T06:33:09.823449+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Request Your Claude Data](https://declauding.org) (Hacker News RSS, 2026-12-31T04:22:03+00:00)
 - [Offline 2026 IRS Schedule C bank CSV categorizer](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer) (Hacker News RSS, 2026-12-27T02:28:47+00:00)
 - [Ask HN: Cyberattacks and data breaches – what do you do?](https://news.ycombinator.com/item?id=51050386) (Hacker News RSS, 2026-12-25T15:19:36+00:00)
 - [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671) (Hacker News RSS, 2026-12-25T05:34:38+00:00)
@@ -58,7 +59,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [The New York Times is shutting down their API](https://news.ycombinator.com/item?id=50736332) (Hacker News RSS, 2026-12-02T21:16:21+00:00)
 - [The Uberization of Software](https://lsrx.net/blog/the-uberization-of-software) (Hacker News RSS, 2026-12-02T20:32:14+00:00)
 - [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss) (Hacker News RSS, 2026-12-02T18:51:35+00:00)
-- [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal) (Hacker News RSS, 2026-11-30T19:40:15+00:00)
 ## Workflow planning toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026) (GitHub Blog, 2026-12-30T16:00:00+00:00)
