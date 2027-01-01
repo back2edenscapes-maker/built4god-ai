@@ -1,5 +1,5 @@
 # BUILT 4 GOD AI — Scout report
-2027-01-01T07:01:59.058733+00:00
+2027-01-01T19:55:43.064705+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
@@ -30,6 +30,8 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks) (Hacker News RSS, 2026-12-06T22:59:51+00:00)
 ## Small software project launch toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply) (Hacker News RSS, 2027-01-01T15:43:02+00:00)
+- [Ask HN: What career will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328) (Hacker News RSS, 2027-01-01T13:04:49+00:00)
 - [Software Isn't Having a Comeback. Cybersecurity Is](https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is) (Hacker News RSS, 2026-12-30T17:47:11+00:00)
 - [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html) (Hacker News RSS, 2026-12-29T15:20:13+00:00)
 - [Jucheware: The Everyday Software of North Korean IT Workers [video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers) (Hacker News RSS, 2026-12-27T16:16:26+00:00)
@@ -60,7 +62,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Am I a developer or just a good Googler? (2013)](https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler) (Hacker News RSS, 2026-12-04T01:49:01+00:00)
 - [The New York Times is shutting down their API](https://news.ycombinator.com/item?id=50736332) (Hacker News RSS, 2026-12-02T21:16:21+00:00)
 - [The Uberization of Software](https://lsrx.net/blog/the-uberization-of-software) (Hacker News RSS, 2026-12-02T20:32:14+00:00)
-- [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss) (Hacker News RSS, 2026-12-02T18:51:35+00:00)
 ## Workflow planning toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026) (GitHub Blog, 2026-12-30T16:00:00+00:00)

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:01:59.058733+00:00",
+  "generated_at": "2027-01-01T19:55:43.064705+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -110,7 +110,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2027-01-01T07:01:53.745595+00:00",
+          "seen": "2027-01-01T19:55:37.614624+00:00",
           "niche": "data"
         },
         {
@@ -223,11 +223,27 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 31,
+      "demand_signal_count": 32,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
+          "title": "What if the bottleneck is software demand, not supply?",
+          "source": "Hacker News RSS",
+          "published": "2027-01-01T15:43:02+00:00",
+          "seen": "2027-01-01T19:55:37.614624+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "title": "Ask HN: What career will you switch to when AI replaces developers?",
+          "source": "Hacker News RSS",
+          "published": "2027-01-01T13:04:49+00:00",
+          "seen": "2027-01-01T19:55:37.614624+00:00",
+          "niche": "software"
+        },
         {
           "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is",
           "title": "Software Isn't Having a Comeback. Cybersecurity Is",
@@ -467,14 +483,6 @@
           "published": "2026-12-02T20:32:14+00:00",
           "seen": "2026-12-03T07:33:46.510879+00:00",
           "niche": "software"
-        },
-        {
-          "url": "https://github.com/finiteloop/truss",
-          "title": "Truss: A programming language optimized for agent-written software",
-          "source": "Hacker News RSS",
-          "published": "2026-12-02T18:51:35+00:00",
-          "seen": "2026-12-03T07:33:46.510879+00:00",
-          "niche": "software"
         }
       ],
       "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
@@ -500,7 +508,7 @@
           "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
           "source": "GitHub Blog",
           "published": "2026-12-30T16:00:00+00:00",
-          "seen": "2027-01-01T07:01:53.745595+00:00",
+          "seen": "2027-01-01T19:55:37.614624+00:00",
           "niche": "workflow"
         },
         {
