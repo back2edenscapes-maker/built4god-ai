@@ -1,9 +1,10 @@
 # BUILT 4 GOD AI — Scout report
-2026-12-31T19:54:48.959436+00:00
+2027-01-01T07:01:59.058733+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Chat titles and location data erroneously shared with fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) (Hacker News RSS, 2027-01-01T02:25:31+00:00)
 - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) (Hacker News RSS, 2026-12-31T15:01:25+00:00)
 - [Request Your Claude Data](https://declauding.org) (Hacker News RSS, 2026-12-31T04:22:03+00:00)
 - [Offline 2026 IRS Schedule C bank CSV categorizer](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer) (Hacker News RSS, 2026-12-27T02:28:47+00:00)

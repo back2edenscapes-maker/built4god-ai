@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:54:48.959436+00:00",
+  "generated_at": "2027-01-01T07:01:59.058733+00:00",
   "opportunities": [
     {
       "id": "data",
@@ -12,11 +12,19 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 23,
+      "demand_signal_count": 24,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "source": "Hacker News RSS",
+          "published": "2027-01-01T02:25:31+00:00",
+          "seen": "2027-01-01T07:01:53.745595+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
           "title": "ChatGPT Desktop uploads local code with training and analytics off",
@@ -102,7 +110,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-31T19:54:48.402451+00:00",
+          "seen": "2027-01-01T07:01:53.745595+00:00",
           "niche": "data"
         },
         {
@@ -492,7 +500,7 @@
           "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
           "source": "GitHub Blog",
           "published": "2026-12-30T16:00:00+00:00",
-          "seen": "2026-12-31T19:54:48.402451+00:00",
+          "seen": "2027-01-01T07:01:53.745595+00:00",
           "niche": "workflow"
         },
         {
