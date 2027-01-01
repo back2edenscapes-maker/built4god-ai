@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:26:03.395466+00:00",
+  "generated_at": "2027-01-01T16:43:19.825623+00:00",
   "mode": "research_and_drafts_only",
   "published_automatically": false,
   "new_drafts": [],
@@ -66,11 +66,27 @@
         "potential_revenue": 1,
         "speed_to_launch": 5
       },
-      "demand_signal_count": 14,
+      "demand_signal_count": 15,
       "competition_status": "unverified",
       "revenue_status": "unverified",
       "startup_cost_usd": 0,
       "evidence": [
+        {
+          "url": "https://github.com/openai/codex/issues/71902",
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "source": "Hacker News RSS",
+          "published": "2027-01-01T07:21:10+00:00",
+          "seen": "2027-01-01T16:43:19.826001+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "source": "Hacker News RSS",
+          "published": "2027-01-01T02:25:31+00:00",
+          "seen": "2027-01-01T16:43:19.826001+00:00",
+          "niche": "data"
+        },
         {
           "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
           "title": "ChatGPT Desktop uploads local code with training and analytics off",
@@ -132,7 +148,7 @@
           "title": "What if your data analytics agent can learn in between requests?",
           "source": "GitHub Blog",
           "published": "2026-12-22T16:00:00+00:00",
-          "seen": "2026-12-31T16:26:03.396014+00:00",
+          "seen": "2027-01-01T16:43:19.826001+00:00",
           "niche": "data"
         },
         {
@@ -173,14 +189,6 @@
           "source": "Hacker News RSS",
           "published": "2026-12-07T14:06:55+00:00",
           "seen": "2026-12-07T21:55:02.409003+00:00",
-          "niche": "data"
-        },
-        {
-          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-          "title": "ATProto's private data protocol is now in beta",
-          "source": "Hacker News RSS",
-          "published": "2026-12-01T19:07:37+00:00",
-          "seen": "2026-12-02T05:48:19.626617+00:00",
           "niche": "data"
         }
       ],
@@ -386,7 +394,7 @@
           "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
           "source": "GitHub Blog",
           "published": "2026-12-30T16:00:00+00:00",
-          "seen": "2026-12-31T16:26:03.396014+00:00",
+          "seen": "2027-01-01T16:43:19.826001+00:00",
           "niche": "workflow"
         },
         {
