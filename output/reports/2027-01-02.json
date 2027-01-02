@@ -1,0 +1,545 @@
+{
+  "generated_at": "2027-01-02T06:32:37.831367+00:00",
+  "opportunities": [
+    {
+      "id": "data",
+      "title": "Data quality checklist and tracking workbook",
+      "score": 21,
+      "dimensions_1_to_5": {
+        "startup_cost": 5,
+        "competition": 1,
+        "automation_feasibility": 4,
+        "potential_revenue": 1,
+        "speed_to_launch": 5
+      },
+      "demand_signal_count": 25,
+      "competition_status": "unverified",
+      "revenue_status": "unverified",
+      "startup_cost_usd": 0,
+      "evidence": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+          "source": "Hacker News RSS",
+          "published": "2027-01-01T17:20:37+00:00",
+          "seen": "2027-01-02T06:32:33.195830+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "source": "Hacker News RSS",
+          "published": "2027-01-01T02:25:31+00:00",
+          "seen": "2027-01-01T07:01:53.745595+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "source": "Hacker News RSS",
+          "published": "2026-12-31T15:01:25+00:00",
+          "seen": "2026-12-31T19:54:48.402451+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://declauding.org",
+          "title": "Request Your Claude Data",
+          "source": "Hacker News RSS",
+          "published": "2026-12-31T04:22:03+00:00",
+          "seen": "2026-12-31T06:33:09.255220+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+          "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+          "source": "Hacker News RSS",
+          "published": "2026-12-27T02:28:47+00:00",
+          "seen": "2026-12-27T13:26:44.761197+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51050386",
+          "title": "Ask HN: Cyberattacks and data breaches \u2013 what do you do?",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T15:19:36+00:00",
+          "seen": "2026-12-25T22:59:17.663275+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T05:34:38+00:00",
+          "seen": "2026-12-25T13:56:08.622397+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+          "title": "Zerotier Data Security Incident",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T02:49:27+00:00",
+          "seen": "2026-12-25T13:56:08.622397+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://mafrance.app/jugementOVMF.pdf",
+          "title": "French court forces public DNS providers to censor data visualization site [pdf]",
+          "source": "Hacker News RSS",
+          "published": "2026-12-24T12:13:57+00:00",
+          "seen": "2026-12-24T22:59:32.743170+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+          "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+          "source": "Hacker News RSS",
+          "published": "2026-12-23T14:17:17+00:00",
+          "seen": "2026-12-23T23:03:07.560548+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "source": "Hacker News RSS",
+          "published": "2026-12-23T00:28:03+00:00",
+          "seen": "2026-12-23T06:07:31.745446+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "title": "Claude Opus 5.6 requires data retention by default",
+          "source": "Hacker News RSS",
+          "published": "2026-12-22T17:21:32+00:00",
+          "seen": "2026-12-22T23:12:12.871843+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "source": "GitHub Blog",
+          "published": "2026-12-22T16:00:00+00:00",
+          "seen": "2027-01-02T06:32:33.195830+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://github.com/wojfil/iskierka",
+          "title": "Iskierka \u2013 programming language for synthetic data generation",
+          "source": "Hacker News RSS",
+          "published": "2026-12-20T20:53:11+00:00",
+          "seen": "2026-12-21T05:46:37.676334+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://luxir.org",
+          "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+          "source": "Hacker News RSS",
+          "published": "2026-12-20T17:54:24+00:00",
+          "seen": "2026-12-21T05:46:37.676334+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+          "title": "AMD's Venice SoC: Navigating the Data Canals",
+          "source": "Hacker News RSS",
+          "published": "2026-12-20T03:36:13+00:00",
+          "seen": "2026-12-20T21:40:03.116285+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien",
+          "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+          "source": "Hacker News RSS",
+          "published": "2026-12-18T19:22:34+00:00",
+          "seen": "2026-12-19T05:19:54.101588+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+          "source": "Hacker News RSS",
+          "published": "2026-12-18T18:20:59+00:00",
+          "seen": "2026-12-19T05:19:54.101588+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026",
+          "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+          "source": "Hacker News RSS",
+          "published": "2026-12-16T18:45:47+00:00",
+          "seen": "2026-12-16T21:07:58.946772+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium",
+          "title": "Toronto approves one-year data centre moratorium",
+          "source": "Hacker News RSS",
+          "published": "2026-12-16T17:53:23+00:00",
+          "seen": "2026-12-16T21:07:58.946772+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
+          "title": "Pretraining data can play a large role in misalignment",
+          "source": "Hacker News RSS",
+          "published": "2026-12-11T01:42:06+00:00",
+          "seen": "2026-12-11T15:14:29.730176+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://blacklight.science/posts/papers-report-rng-data",
+          "title": "500 papers report randomly generated numbers as data",
+          "source": "Hacker News RSS",
+          "published": "2026-12-10T23:54:58+00:00",
+          "seen": "2026-12-11T15:14:29.730176+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+          "title": "Australia Post hacked, data of 5M customers accessed",
+          "source": "Hacker News RSS",
+          "published": "2026-12-08T15:15:31+00:00",
+          "seen": "2026-12-08T18:37:01.292762+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space",
+          "title": "Data centers in space don't work",
+          "source": "Hacker News RSS",
+          "published": "2026-12-07T00:02:37+00:00",
+          "seen": "2026-12-07T08:22:05.340201+00:00",
+          "niche": "data"
+        },
+        {
+          "url": "https://unseen-japan.com/karte-data-leak-japan-banks",
+          "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+          "source": "Hacker News RSS",
+          "published": "2026-12-06T22:59:51+00:00",
+          "seen": "2026-12-07T08:22:05.340201+00:00",
+          "niche": "data"
+        }
+      ],
+      "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
+    },
+    {
+      "id": "software",
+      "title": "Small software project launch toolkit",
+      "score": 21,
+      "dimensions_1_to_5": {
+        "startup_cost": 5,
+        "competition": 1,
+        "automation_feasibility": 4,
+        "potential_revenue": 1,
+        "speed_to_launch": 5
+      },
+      "demand_signal_count": 30,
+      "competition_status": "unverified",
+      "revenue_status": "unverified",
+      "startup_cost_usd": 0,
+      "evidence": [
+        {
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
+          "title": "What if the bottleneck is software demand, not supply?",
+          "source": "Hacker News RSS",
+          "published": "2027-01-01T15:43:02+00:00",
+          "seen": "2027-01-01T19:55:37.614624+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "title": "Ask HN: What career will you switch to when AI replaces developers?",
+          "source": "Hacker News RSS",
+          "published": "2027-01-01T13:04:49+00:00",
+          "seen": "2027-01-01T19:55:37.614624+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is",
+          "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+          "source": "Hacker News RSS",
+          "published": "2026-12-30T17:47:11+00:00",
+          "seen": "2026-12-30T19:37:35.533536+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+          "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+          "source": "Hacker News RSS",
+          "published": "2026-12-29T15:20:13+00:00",
+          "seen": "2026-12-29T20:01:36.295969+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+          "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+          "source": "Hacker News RSS",
+          "published": "2026-12-27T16:16:26+00:00",
+          "seen": "2026-12-27T22:21:16.660565+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51073954",
+          "title": "Ask HN: What software is made by humans?",
+          "source": "Hacker News RSS",
+          "published": "2026-12-27T14:08:15+00:00",
+          "seen": "2026-12-27T22:21:16.660565+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://tinyapps.org",
+          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+          "source": "Hacker News RSS",
+          "published": "2026-12-27T13:45:12+00:00",
+          "seen": "2026-12-27T22:21:16.660565+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "source": "Hacker News RSS",
+          "published": "2026-12-27T04:46:00+00:00",
+          "seen": "2026-12-27T13:26:44.761197+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
+          "title": "Is Your API Latin or Mandarin?",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T17:56:10+00:00",
+          "seen": "2026-12-25T22:59:17.663275+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+          "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T14:59:14+00:00",
+          "seen": "2026-12-25T22:59:17.663275+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+          "title": "The App Store and the end of software scarcity",
+          "source": "Hacker News RSS",
+          "published": "2026-12-24T17:56:56+00:00",
+          "seen": "2026-12-25T06:11:52.791728+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+          "title": "Samsung moves SmartThings API access behind paywall",
+          "source": "Hacker News RSS",
+          "published": "2026-12-24T08:12:25+00:00",
+          "seen": "2026-12-24T14:02:41.043809+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://martinfowler.com/fragments/2026-12-21.html",
+          "title": "Notes from the Thoughtworks Future of Software Development Retreat",
+          "source": "Hacker News RSS",
+          "published": "2026-12-24T07:52:25+00:00",
+          "seen": "2026-12-24T14:02:41.043809+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+          "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+          "source": "Hacker News RSS",
+          "published": "2026-12-22T17:56:45+00:00",
+          "seen": "2026-12-22T23:12:12.871843+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://developer.bosch-homecomfortgroup.com",
+          "title": "Bosch launches official heat pump APIs for local and remote access",
+          "source": "Hacker News RSS",
+          "published": "2026-12-22T11:36:06+00:00",
+          "seen": "2026-12-22T14:10:46.322898+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+          "title": "Anthropic's developer backlash has officially broken a GitHub record",
+          "source": "Hacker News RSS",
+          "published": "2026-12-21T00:50:08+00:00",
+          "seen": "2026-12-21T05:46:37.676334+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://colinhacks.com/essays/typescript-content-mappers",
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "source": "Hacker News RSS",
+          "published": "2026-12-20T07:48:49+00:00",
+          "seen": "2026-12-20T21:40:03.116285+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "title": "Don't pay Claude API rates",
+          "source": "Hacker News RSS",
+          "published": "2026-12-19T22:47:07+00:00",
+          "seen": "2026-12-20T12:26:38.327475+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
+          "title": "Capitalism and Inefficient Consumption",
+          "source": "Hacker News RSS",
+          "published": "2026-12-19T18:19:24+00:00",
+          "seen": "2026-12-20T05:09:43.200327+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate",
+          "title": "DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate",
+          "source": "Hacker News RSS",
+          "published": "2026-12-18T18:23:29+00:00",
+          "seen": "2026-12-19T05:19:54.101588+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://openintelligence.foundation/protect-open-models",
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "source": "Hacker News RSS",
+          "published": "2026-12-16T00:36:57+00:00",
+          "seen": "2026-12-16T08:38:35.388408+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://tadhglewis.dev/github-sponsors-not-paid",
+          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "source": "Hacker News RSS",
+          "published": "2026-12-14T11:52:31+00:00",
+          "seen": "2026-12-14T14:17:11.709743+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://vurt.org/articles/leaving-canonical",
+          "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+          "source": "Hacker News RSS",
+          "published": "2026-12-13T23:31:19+00:00",
+          "seen": "2026-12-14T14:17:11.709743+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+          "title": "Is your son an open source AI hacker?",
+          "source": "Hacker News RSS",
+          "published": "2026-12-11T05:00:21+00:00",
+          "seen": "2026-12-11T15:14:29.730176+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
+          "title": "AI made me quit my developer career",
+          "source": "Hacker News RSS",
+          "published": "2026-12-09T00:33:18+00:00",
+          "seen": "2026-12-09T11:32:26.600380+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://takeitapart.app",
+          "title": "Bento: Take Software Apart",
+          "source": "Hacker News RSS",
+          "published": "2026-12-07T15:30:00+00:00",
+          "seen": "2026-12-08T02:08:34.365340+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://github.com/matu6968/open-mt7601u-fw",
+          "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+          "source": "Hacker News RSS",
+          "published": "2026-12-06T21:33:36+00:00",
+          "seen": "2026-12-07T08:22:05.340201+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "title": "Mid-conversation system instructions in the Gemini API",
+          "source": "Hacker News RSS",
+          "published": "2026-12-06T17:08:35+00:00",
+          "seen": "2026-12-06T20:36:35.717299+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+          "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+          "source": "Hacker News RSS",
+          "published": "2026-12-04T04:14:12+00:00",
+          "seen": "2026-12-04T07:58:50.189838+00:00",
+          "niche": "software"
+        },
+        {
+          "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+          "title": "Am I a developer or just a good Googler? (2013)",
+          "source": "Hacker News RSS",
+          "published": "2026-12-04T01:49:01+00:00",
+          "seen": "2026-12-04T07:58:50.189838+00:00",
+          "niche": "software"
+        }
+      ],
+      "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
+    },
+    {
+      "id": "workflow",
+      "title": "Workflow planning toolkit",
+      "score": 21,
+      "dimensions_1_to_5": {
+        "startup_cost": 5,
+        "competition": 1,
+        "automation_feasibility": 4,
+        "potential_revenue": 1,
+        "speed_to_launch": 5
+      },
+      "demand_signal_count": 5,
+      "competition_status": "unverified",
+      "revenue_status": "unverified",
+      "startup_cost_usd": 0,
+      "evidence": [
+        {
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "source": "GitHub Blog",
+          "published": "2026-12-30T16:00:00+00:00",
+          "seen": "2027-01-02T06:32:33.195830+00:00",
+          "niche": "workflow"
+        },
+        {
+          "url": "https://regolith-desktop.com",
+          "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+          "source": "Hacker News RSS",
+          "published": "2026-12-25T06:44:12+00:00",
+          "seen": "2026-12-25T13:56:08.622397+00:00",
+          "niche": "workflow"
+        },
+        {
+          "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+          "title": "Ironies of Automation [pdf] (1983)",
+          "source": "Hacker News RSS",
+          "published": "2026-12-23T21:53:41+00:00",
+          "seen": "2026-12-24T06:13:55.143585+00:00",
+          "niche": "workflow"
+        },
+        {
+          "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+          "title": "Is technological stagnation behind construction's poor productivity?",
+          "source": "Hacker News RSS",
+          "published": "2026-12-23T14:52:28+00:00",
+          "seen": "2026-12-23T23:03:07.560548+00:00",
+          "niche": "workflow"
+        },
+        {
+          "url": "https://lukstei.com/dsh-plugins",
+          "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+          "source": "Hacker News RSS",
+          "published": "2026-12-17T22:30:17+00:00",
+          "seen": "2026-12-18T12:53:24.846282+00:00",
+          "niche": "workflow"
+        }
+      ],
+      "validation_required": "News relevance is not purchase intent. Interview buyers and compare alternatives before listing."
+    }
+  ],
+  "source_errors": [],
+  "verified_manual_revenue": [],
+  "note": "Heuristic leads, not validated businesses or earnings forecasts."
+}

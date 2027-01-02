@@ -1,9 +1,10 @@
 # BUILT 4 GOD AI — Scout report
-2027-01-01T19:55:43.064705+00:00
+2027-01-02T06:32:37.831367+00:00
 Heuristic leads, not validated businesses or earnings forecasts.
 
 ## Data quality checklist and tracking workbook — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
+- [Anthropic says it 'unintentionally' sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift) (Hacker News RSS, 2027-01-01T17:20:37+00:00)
 - [Chat titles and location data erroneously shared with fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) (Hacker News RSS, 2027-01-01T02:25:31+00:00)
 - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) (Hacker News RSS, 2026-12-31T15:01:25+00:00)
 - [Request Your Claude Data](https://declauding.org) (Hacker News RSS, 2026-12-31T04:22:03+00:00)
@@ -60,8 +61,6 @@ News relevance is not purchase intent. Interview buyers and compare alternatives
 - [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) (Hacker News RSS, 2026-12-06T17:08:35+00:00)
 - [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble) (Hacker News RSS, 2026-12-04T04:14:12+00:00)
 - [Am I a developer or just a good Googler? (2013)](https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler) (Hacker News RSS, 2026-12-04T01:49:01+00:00)
-- [The New York Times is shutting down their API](https://news.ycombinator.com/item?id=50736332) (Hacker News RSS, 2026-12-02T21:16:21+00:00)
-- [The Uberization of Software](https://lsrx.net/blog/the-uberization-of-software) (Hacker News RSS, 2026-12-02T20:32:14+00:00)
 ## Workflow planning toolkit — priority 21/30
 News relevance is not purchase intent. Interview buyers and compare alternatives before listing.
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026) (GitHub Blog, 2026-12-30T16:00:00+00:00)
